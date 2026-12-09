@@ -1,0 +1,20 @@
+# Recovered Lean kernels
+
+This package preserves the selected Sketched modules verbatim under their original namespaces. Their MIT notice is in LICENSE.sketched. The source revision and file digests below identify the upstream inputs. Modules under MAP/ and Audit.lean are MAP additions. The MIT notice applies to the recovered files. Listed digests identify the recovered checkout bytes, which may differ from Git blobs by line endings.
+
+For a standalone build, run `lake build` in this directory with the locked manifest and compatible Mathlib artifacts. To reuse a matching, already built Windows package directory without writing into it, run `./build-cached.ps1 -Packages <package-directory>`. It checks the dependency revisions and emits fresh MAP modules under .lake/cache-build. Invoke the regular Lake and cached build paths separately.
+
+| Local module | Upstream source | SHA-256 |
+|---|---|---|
+| ForcingAnalysis/Book5.lean | [source](https://github.com/PaulTiffany/sketched/blob/edc148696a740d319732fedd3da8e207c93ad5c3/verification/lean/ForcingAnalysis/ForcingAnalysis/Book5.lean) | 8fad40985cab2af329314bcf026396565c724e72dd5123dbb58bd7c637375197 |
+| ForcingAnalysis/Book5Alignment.lean | [source](https://github.com/PaulTiffany/sketched/blob/edc148696a740d319732fedd3da8e207c93ad5c3/verification/lean/ForcingAnalysis/ForcingAnalysis/Book5Alignment.lean) | 865fb4ca219934379394d10f36d8e5c4c90880c59df0eee750d3a7c81e1cbd95 |
+| ForcingAnalysis/Book5AlignmentDynamics.lean | [source](https://github.com/PaulTiffany/sketched/blob/edc148696a740d319732fedd3da8e207c93ad5c3/verification/lean/ForcingAnalysis/ForcingAnalysis/Book5AlignmentDynamics.lean) | 5e5ea3563912e47ea14bcf7bf945e7aa342473b2d7765543f38b46f09f23972a |
+| ForcingAnalysis/Book5ConvergenceMAP.lean | [source](https://github.com/PaulTiffany/sketched/blob/edc148696a740d319732fedd3da8e207c93ad5c3/verification/lean/ForcingAnalysis/ForcingAnalysis/Book5ConvergenceMAP.lean) | 8101bebfdc75edb3f28f84ea378e3cc41ade048cd9413afb06894300a8e5a141 |
+| ForcingAnalysis/Book5DualityProof.lean | [source](https://github.com/PaulTiffany/sketched/blob/edc148696a740d319732fedd3da8e207c93ad5c3/verification/lean/ForcingAnalysis/ForcingAnalysis/Book5DualityProof.lean) | 439470d9817e74fe4ea7a115f0b1ff71549147444046c63fc07f6528f10e4338 |
+| ForcingAnalysis/Book5EnhancedDuality.lean | [source](https://github.com/PaulTiffany/sketched/blob/edc148696a740d319732fedd3da8e207c93ad5c3/verification/lean/ForcingAnalysis/ForcingAnalysis/Book5EnhancedDuality.lean) | ae10798b6027a5b6ffc218addc2646c58fd61324daf8c1b92fbc86ce5030ad03 |
+| ForcingAnalysis/Book5MAP.lean | [source](https://github.com/PaulTiffany/sketched/blob/edc148696a740d319732fedd3da8e207c93ad5c3/verification/lean/ForcingAnalysis/ForcingAnalysis/Book5MAP.lean) | 5ae27e228d32e9055e66b4b6214ee3955cf60641fca4debf4231e402d4621562 |
+| ForcingAnalysis/Book5Residue.lean | [source](https://github.com/PaulTiffany/sketched/blob/edc148696a740d319732fedd3da8e207c93ad5c3/verification/lean/ForcingAnalysis/ForcingAnalysis/Book5Residue.lean) | a147d1b959adcde2c41b834a0c7f1d2531b1cf4d956dab41e19a5ad371aca7df |
+| ForcingAnalysis/Book5Thermodynamics.lean | [source](https://github.com/PaulTiffany/sketched/blob/edc148696a740d319732fedd3da8e207c93ad5c3/verification/lean/ForcingAnalysis/ForcingAnalysis/Book5Thermodynamics.lean) | b4dcb5dd433ce546bb23550475a0c455d07f4aafe421090ac9a1c5a59004f15a |
+| ForcingKernel/Forcing.lean | [source](https://github.com/PaulTiffany/sketched/blob/edc148696a740d319732fedd3da8e207c93ad5c3/verification/lean/ForcingKernel/ForcingKernel/Forcing.lean) | fba41b24564a7b73eccff2a7e59401dd9eb45c4ea113f89b161ba079e4903e6f |
+| ForcingKernel/Schema.lean | [source](https://github.com/PaulTiffany/sketched/blob/edc148696a740d319732fedd3da8e207c93ad5c3/verification/lean/ForcingKernel/ForcingKernel/Schema.lean) | 19e21974469e88b47d014f7ea87d4893e78b55955597954e6b11be5bf6274d18 |
+| ForcingKernel/Site.lean | [source](https://github.com/PaulTiffany/sketched/blob/edc148696a740d319732fedd3da8e207c93ad5c3/verification/lean/ForcingKernel/ForcingKernel/Site.lean) | e568f9b31abddb464234e9c4abfa66d29c432c278d660813eaa9659d96453db7 |

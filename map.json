@@ -13,9 +13,122 @@
     "counterexample": "Mechanically checked construction showing a proposed implication is insufficient.",
     "ancestral": "Earlier machinery related to MAP without retroactive MAP labeling.",
     "compatible": "Application compatible with MAP but not established as MAP-derived.",
+    "proposed_correction": "A proposed change to a source claim or criterion whose mathematical status is recorded separately.",
+    "open_obligation": "A source correspondence or derivation required for a stronger claim remains unresolved.",
     "interpretation": "Explanatory synthesis rather than a source-level theorem."
   },
   "claims": [
+    {
+      "id": "principia.test_time_band_correction",
+      "status": "proposed_correction",
+      "statement": "Apply exhaustiveness to the directional sign pair at a fixed observer test. Require separate consequential, causal, and viability premises for regime ascription.",
+      "source": {"book": "V", "labels": ["theorem:bk5_map_mad_mas_trichotomy"], "path": "lean/MAP/TestTime.lean"}
+    },
+    {
+      "id": "lean.test_time_directional_partition",
+      "status": "mechanically_proved",
+      "statement": "Each fixed pair of consequential assessments has exactly one ordered pair of directional signs, including mixed outcomes.",
+      "source": {"path": "lean/MAP/TestTime.lean", "theorem": "MAP.TestTime.directionalPartition"}
+    },
+    {
+      "id": "lean.test_time_regime_exclusivity",
+      "status": "mechanically_proved",
+      "statement": "The proposed warranted MAD, MAP, and MAS ascriptions are pairwise exclusive on a fixed assessment.",
+      "source": {"path": "lean/MAP/TestTime.lean", "theorem": "MAP.TestTime.warrantedExclusive"}
+    },
+    {
+      "id": "lean.test_time_common_code_mas",
+      "status": "mechanically_proved",
+      "statement": "Zero assessed progress, individual viability, and consequential fiber loss in a matched common-code intervention suffice for the proposed MAS ascription.",
+      "source": {"path": "lean/MAP/TestTime.lean", "theorem": "MAP.TestTime.masOfCommonCode"}
+    },
+    {
+      "id": "lean.reciprocal_fidelity_ratio",
+      "status": "mechanically_proved",
+      "statement": "For every orbit of the unit-weight present-memory update starting in the nonnegative quadrant away from zero, the present-to-memory ratio tends to the golden ratio.",
+      "source": {"path": "lean/MAP/Reciprocity.lean", "theorem": "MAP.Reciprocity.fidelityRatio"}
+    },
+    {
+      "id": "lean.reciprocal_diagonal_exclusion",
+      "status": "mechanically_proved",
+      "statement": "For positive reciprocity weight, the Book V fidelity update sends (1,1) off the diagonal.",
+      "source": {"path": "lean/MAP/Reciprocity.lean", "theorem": "MAP.Reciprocity.positiveWeightExcludesDiagonal"}
+    },
+    {
+      "id": "lean.reflective_product_derivative",
+      "status": "mechanically_proved",
+      "statement": "In normed-space coordinates differentiable cross-reflection maps give the simultaneous Book VII update an off-diagonal block derivative.",
+      "source": {"path": "lean/MAP/Interaction.lean", "theorem": "MAP.Exchange.interactionDerivative"}
+    },
+    {
+      "id": "lean.return_observation_fibers",
+      "status": "mechanically_proved",
+      "statement": "An observable evaluated after deterministic reciprocal transfer agrees on inputs merged by the outbound transfer.",
+      "source": {"path": "lean/MAP/Exchange.lean", "theorem": "MAP.Exchange.indistinguishableAfterReturn"}
+    },
+    {
+      "id": "principia.covenant_to_joint_update",
+      "status": "open_obligation",
+      "statement": "Justify which state space, timing and update law realize the source covenant. Lean already derives the linearization for the proposed synchronous realization.",
+      "source": {
+        "book": "V",
+        "labels": ["definition:bk5_symbolic_covenant", "definition:bk5_map_mad_mas_band"]
+      }
+    },
+    {
+      "id": "principia.spectral_energy_viability_bridge",
+      "status": "open_obligation",
+      "statement": "Derive the energy and individual viability consequences of the admissible covenant dynamics, including the asserted regime boundaries.",
+      "source": {
+        "book": "V",
+        "labels": ["theorem:bk5_map_mad_mas_trichotomy", "axiom:bk5_mutual_metabolit_viability"]
+      }
+    },
+    {
+      "id": "lean.dyad_closure_eigenpair",
+      "status": "mechanically_proved",
+      "statement": "The Book V balanced two-step closure sends (phi,1) to phi times (phi,1).",
+      "source": {
+        "path": "lean/ForcingAnalysis/Book5.lean",
+        "theorem": "ForcingAnalysis.closureMatrix_eigen_gold"
+      }
+    },
+    {
+      "id": "lean.covenant_parameter_partition",
+      "status": "mechanically_proved",
+      "statement": "Coupling magnitude, critical magnitude and polarity give a unique region including the critical cases.",
+      "source": {
+        "path": "lean/ForcingAnalysis/Book5EnhancedDuality.lean",
+        "theorem": "ForcingAnalysis.Book5EnhancedDuality.existsUnique_regimeCondition"
+      }
+    },
+    {
+      "id": "lean.union_viability_insufficient",
+      "status": "counterexample",
+      "statement": "A nondecreasing union of two viability sets can coexist with shrinkage of an individual set.",
+      "source": {
+        "path": "lean/MAP/Counterexamples.lean",
+        "theorem": "MAP.unionGrowthDoesNotImplyIndividualGrowth"
+      }
+    },
+    {
+      "id": "lean.adjacency_polarity_conflict",
+      "status": "counterexample",
+      "statement": "With positive load and nonnegative coupling norm, negative polarity rules out Lambda greater than one.",
+      "source": {
+        "path": "lean/MAP/Counterexamples.lean",
+        "theorem": "MAP.polarityIncompatibleWithAdjacency"
+      }
+    },
+    {
+      "id": "lean.symmetric_modes_insufficient",
+      "status": "counterexample",
+      "statement": "A symmetric update can amplify the common mode and preserve the difference mode.",
+      "source": {
+        "path": "lean/MAP/Counterexamples.lean",
+        "theorem": "MAP.symmetricModes"
+      }
+    },
     {
       "id": "lean.scalar_convergence",
       "status": "mechanically_proved",

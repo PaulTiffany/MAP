@@ -1,0 +1,18 @@
+name = "MAP"
+defaultTargets = ["MAP"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.31.0"
+
+[[lean_lib]]
+name = "ForcingKernel"
+globs = ["ForcingKernel.+"]
+
+[[lean_lib]]
+name = "ForcingAnalysis"
+globs = ["ForcingAnalysis.+"]
+
+[[lean_lib]]
+name = "MAP"

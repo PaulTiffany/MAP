@@ -97,3 +97,66 @@ That sentence is explanatory prose, not itself a Lean theorem.
 Principia Symbolica develops MAP in a broader symbolic setting involving metabolism, viability, covenants, reflection, mutation, convergence, projection, and relational dynamics.
 
 Those claims should be promoted into this page individually as their exact source and proof status are audited. This page intentionally does not collapse “defined in the formal text” into “mechanically proved in Lean.”
+
+## Dyadic covenant correspondence
+
+| Principia source | Lean evidence | Scope |
+|---|---|---|
+| Book V balanced two-step memory closure and golden spectral invariant | [Book5](lean/ForcingAnalysis/Book5.lean) proves the positive eigenpair, uniqueness of the positive polynomial root, and the Fibonacci ratio limit | The normalized membrane dynamics and their energetic interpretation require a correspondence. |
+| Book V enhanced MAP–MAD parameter classification | [Book5EnhancedDuality](lean/ForcingAnalysis/Book5EnhancedDuality.lean) proves unique region membership, including critical cases | The inputs are coupling magnitude, critical magnitude and polarity. Decoupling is the weak-magnitude branch. |
+| Book V covenant viability and collapse | [Book5MAP](lean/ForcingAnalysis/Book5MAP.lean) and [Book5DualityProof](lean/ForcingAnalysis/Book5DualityProof.lean) prove conditional scalar statements | Book5MAP uses the prescribed affine surplus F₀ + n·Ω·g with g > 0 to prove eventual sign. Its covenant provides typed transfer maps and scalar reflection values. Book5DualityProof supplies a target, contractive gain and regime-specific inequalities. The transfers do not determine either update in these proofs. |
+| Book V coupling ratio and adjacency | [Book5Residue](lean/ForcingAnalysis/Book5Residue.lean) proves ratio inequalities with denominator hypotheses and an independent-scalar partition | The independent partition does not give a MAD branch at Λ > 1 with negative Ω for the signed source ratio and positive denominator. |
+| Book V mutual metabolic viability and MAD–MAP–MAS trichotomy | [Counterexamples](lean/MAP/Counterexamples.lean) checks union growth with individual loss, rotation moduli, symmetric mode behavior and a negative initial surplus with a positive limit | The source needs a derived operator family, a precise boundary convention, and energy and individual-viability laws before the general trichotomy can be claimed. |
+
+The package's [provenance](lean/README.md) identifies the recovered source. [Audit.lean](lean/Audit.lean) lists the declarations selected for axiom inspection.
+
+## Reciprocal exchange and the two sourced updates
+
+| Source and coordinates | Consequence | Correspondence still required |
+|---|---|---|
+| Book V, symbolic covenant (235–247) and faithful shade transfer (2963–3004) | For typed transfers in both directions, a return observation factors through the outbound map. Inputs merged on departure remain observationally equal after any deterministic return. Exact decoding preserves every observable and commuting observation squares compose. See MAP.Exchange. | Adaptation permits modulation. It specifies neither a sampling law nor a universal order for transfer, drift and reflection. |
+| Book V, Two-Way Street tensor (2841–2909) | From one observer's perspective, present fidelity and retained reciprocal fidelity update simultaneously to (m+w r,m), w>0. Its derivative at every point is the same linear map. Its two roots are (1±√(1+4w))/2. At balance the exact modal solution gives ratio convergence for a nonzero dominant component. See MAP.Reciprocity. | The coordinates describe one agent's model and its model of the other's model of itself. Identifying these with two membrane tangent coordinates requires an observation map intertwining the updates. |
+| Book VII, Two-Way Street convergence (1029ff.) | The simultaneous cross-reflection map Φ(x,y)=(R_A(y),R_B(x)) squares to the two round trips. In differentiable charts at a fixed pair its Jacobian sends (u,v) to (DR_A(y)v,DR_B(x)u). Under the source Lipschitz bounds its maximum-product-metric constant is at most max(κ_A,κ_B). A nonempty complete product and constant below one give the fixed point. | Book V's tensor product acts on tensor coordinates. No source identification supplies this off-diagonal product derivative from that tensor. A strictly contractive update cannot have an expanding φ mode in the same tangent norm. |
+| Books III (252ff.) and VII (1149ff.) | Book III weights stability ratios by 1+γ times the sum of pairwise mutual informations. Book VII permits an interaction-energy term in addition to both marginal energies. | A deterministic transfer specifies a pushforward only after choosing the input law. Neither formula determines a time-dependent joint law, conditional feedback channel or recovery law. |
+| Book II (136ff.) and Book V (134, 220, 1500) | The density functional is expected Hamiltonian minus temperature times entropy. Process free energy is cost − T_meta · (effectiveness + internal coherence). Book V defines MAP by a strictly positive finite limit of exchange surplus. That implies eventual positive surplus. | Identify a common baseline, payoff sign, Hamiltonian, flux and evaluation law before equating these quantities. A positive joint limit gives no lower bound on both individual free energies. The source viability axiom controls union inclusion. |
+
+For the balanced closure express initial (m,r) as a(φ,1)+b(ψ,1), where ψ=1−φ, a=(m−ψr)/(φ−ψ) and b=r−a. For nonnegative initial data other than zero, a>0. The pure ψ mode has a=0 and retains ratio ψ wherever defined. Raw balanced fidelity grows for a>0. Its logarithmic growth rate is a horizon observable. Positive limiting energetic surplus requires another law.
+
+**Adjudication required.** Which state space and time step carry the band operator? Which channel maps a concrete membrane pair to the two fidelities, with what normalization and noise law? Which source quantity pays for or realizes the observed horizon gain? What source rule links w to Ω and Λ? For every positive w the fidelity update already has two distinct real roots, and its dominant direction (λ,1) is diagonal only at the zero-weight boundary. Increasing w beyond one therefore cannot produce the stated MAS merger in these coordinates. A discriminant crossing to MAD also requires an operator family beyond positive w. Weak coupling, frozen similarity, and the critical equality cases require separate definitions. A KL estimate additionally needs time-indexed laws with support or absolute-continuity control and a quantitative drift bound. Population-share convergence continues to require its own fitness and recurrence hypotheses.
+
+A further ambiguity affects exclusivity. A frozen MAS orbit with conserved **positive** exchange surplus satisfies the Book V positive-limit MAP predicate literally. To exclude it requires a distinctness or progress clause, an energetic condition excluding positive frozen surplus, or an explicit distinction between the name of the spectral sector and the energetic predicate. The source has to settle which statement is intended. Negative derivative alone also leaves the limiting energy level and collapse rate undetermined.
+
+The general derivative formula is checked in MAP.Exchange.interactionDerivative. MAP.Exchange.unspecifiedSurplus shows exactly why specifying only a trajectory leaves the energy limit open: constant observables realize every real target on that same trajectory. To invoke Book II dissipation or a Book V viability threshold one must first justify the choice of observable.
+
+For the KL claim, even absolute continuity needs a quantitative interpretation. On a fixed finite state space with initial law uniformly bounded below by ε>0, every subsequent law satisfies D(Pₙ‖P₀) ≤ log(1/ε), since log Pₙ(i) ≤ 0. Such a model cannot sustain the asserted MAD linear lower bound indefinitely. An expanding support, a different baseline or another unbounded information geometry would change that analysis and requires source justification.
+
+## Regime ascription at a test
+
+The signed quantity compares two evaluations of the same consequential good under a specified observer, retained evidence and comparator. MAP.TestTime proves exactly one sign for each direction, hence exactly one ordered pair of signs. Mixed signs remain visible. Reports are indexed by the test and make claims about assessed histories or matched modeled branches available there.
+
+| Ascription | Additional premises |
+|---|---|
+| MAD | Both comparisons are negative and the matched intervention attributes the harm to an antagonistic covenant. |
+| MAP | Both comparisons are positive, both participants satisfy their individual viability tests, and the realized tasks were unavailable both before exchange and in the matched reference. |
+| MAS | Both progress comparisons are zero and both participants pass their viability tests. An imposition intervention must additionally account for lost actionable distinctions relative to retained independent representations. Progress and imposition-loss comparisons may use different baselines. |
+
+These ascriptions are pairwise exclusive on the fixed assessment. General exhaustiveness applies to the ordered sign pair. In particular a zero pair supplies no imposition witness. The neutral-delivery theorem in MAP.Consequence gives decoupling as two independent endogenous orbits. A matched unchanged comparison gives zero, while a consequential response preserved through a common code precludes the loss witness for that task.
+
+The product dynamics are in MAP.CovenantDynamics, using explicitly proposed synchronous timing and separate local state, drift, observation, delivery and response. MAP.TestTime.receiptAssessment reads one participant's bounded view at a retained horizon in the ordinary and ablated branches. Its acquisition theorem uses the actual enacted response and an incompatible fiber in both the prior and ablated views. The public reduction interface requires an explicit decoder commuting on the retained histories. Task feasibility and adequacy remain premises.
+
+The Book V finite positive limit measures sustained exchange benefit. The test-time acquisitions use only their supplied comparison evidence. The golden ratio governs the balanced local closure, and pure cross-reflection has sign-symmetric algebraic spectrum. A spectral observation can enter retained evidence with a validated assessment rule. An energetic bound can justify a positive sign where the chosen value has an explicit lower calibration to that bound. Process energy, state free energy, exchange surplus and task assessment retain their separate definitions.
+
+This changes the scope of the original Book V exhaustiveness claim. The proved partition concerns a specified observer and consequential assessment at a test. Regime names express warranted ascriptions with causal and viability premises. The global spectral classification and identification of a signed threshold with a transition remain separate source claims.
+
+## Declaration index
+
+| Principia reference or proposed extension | Lean declaration | Status and premises |
+|---|---|---|
+| Book V, balanced memory closure and golden spectral invariant | [fidelityRatio](lean/MAP/Reciprocity.lean) | Checked for the unit-weight update on nonzero, nonnegative initial fidelity. |
+| Book V, enhanced MAP–MAD classification | [existsUnique_regimeCondition](lean/ForcingAnalysis/Book5EnhancedDuality.lean) | Checked partition of magnitude and polarity inputs, including weak and critical cases. |
+| Book VII, simultaneous cross-reflection | [interactionDerivative](lean/MAP/Interaction.lean), [neg_mem_iff](lean/MAP/CrossReflection.lean) | Checked derivative with differentiability premises and sign symmetry for pure off-diagonal operators. |
+| Book V covenant, proposed synchronous realization | [jointDerivative and viableOrbit](lean/MAP/CovenantDynamics.lean) | Checked for the specified dynamics with derivative and local admissibility premises. |
+| Observer-relative correction to the Book V band | [directionalPartition and warrantedExclusive](lean/MAP/TestTime.lean) | Checked partition and conditional ascription for the proposed test-time definitions. Score calibration, matched comparison and viability evidence are supplied by the application. |
+| Zero progress versus loss through imposed equivalence | [masOfCommonCode](lean/MAP/TestTime.lean) | Checked sufficient condition using two actionable fiber-loss witnesses. |
+
+The integrated Lean 4.31.0 build used pinned cached Mathlib dependencies. Audit.lean checks the selected declarations for their axiom dependencies. Comprehensive independent assurance remains open.
