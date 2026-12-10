@@ -71,3 +71,12 @@ import MAP
 #print axioms MAP.Recovery.irreversibleAfterThreshold
 #print axioms MAP.Recovery.finiteGrace
 #print axioms MAP.Recovery.repairChangesDomain
+#print axioms MAP.ReciprocalExample.swappedUpdate
+#print axioms MAP.ReciprocalExample.directionalGain
+#print axioms MAP.ReciprocalExample.reciprocalMAP
+#print axioms MAP.ReciprocalExample.reciprocalEvidence
+#print axioms MAP.ReciprocalExample.reservePreserved
+#print axioms MAP.ReciprocalExample.strategicReceipt
+#print axioms MAP.ReciprocalExample.noReserveHarm
+#print axioms MAP.ReciprocalExample.testTimeExclusions
+#print axioms MAP.ReciprocalExample.completedReceipt
