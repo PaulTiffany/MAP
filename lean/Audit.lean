@@ -48,3 +48,16 @@ import MAP
 #print axioms MAP.TestTime.preservedTaskPrecludesMAS
 #print axioms MAP.TestTime.noImpositionPrecludesMAS
 #print axioms MAP.TestTime.positiveOfCalibratedBudget
+#print axioms MAP.Encounter.prescribedPlay
+#print axioms MAP.Encounter.stableVulnerability
+#print axioms MAP.Encounter.acquisitionWitness
+#print axioms MAP.Encounter.reportable
+#print axioms MAP.Encounter.evidenceOdds
+#print axioms MAP.Encounter.informativeStep
+#print axioms MAP.Encounter.successiveOdds
+#print axioms MAP.Encounter.mixedOutside
+#print axioms MAP.Encounter.receiptReport
+#print axioms MAP.Encounter.indistinguishableTest
+#print axioms MAP.Encounter.opposedGoods
+#print axioms MAP.Encounter.discriminatingComparison
+#print axioms MAP.Encounter.noisyReceiptExample

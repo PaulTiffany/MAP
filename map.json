@@ -18,6 +18,13 @@
     "interpretation": "Explanatory synthesis rather than a source-level theorem."
   },
   "claims": [
+    {"id":"lean.encounter.discriminatingComparison","status":"mechanically_proved","statement":"Rivals with identical ordinary views give equal odds before and after a supported ordinary record. Under matched suppression a record more likely under the receipt mechanism increases its odds. noisyReceiptExample realizes both conditions.","source":{"path":"lean/MAP/Encounter.lean","theorem":"MAP.Encounter.discriminatingComparison"}},
+    {"id":"lean.encounter.prescribedPlay","status":"mechanically_proved","statement":"Feasible prescribed message policies reproduce the covenant transition.","source":{"path":"lean/MAP/Encounter.lean","theorem":"MAP.Encounter.prescribedPlay"}},
+    {"id":"lean.encounter.acquisitionWitness","status":"mechanically_proved","statement":"Matched task acquisition implies a case with a unit realized binary score gain.","source":{"path":"lean/MAP/Encounter.lean","theorem":"MAP.Encounter.acquisitionWitness"}},
+    {"id":"lean.encounter.receiptReport","status":"mechanically_proved","statement":"Exact reportability of the matched receipt contrast is equivalent to constancy on retained evidence fibers.","source":{"path":"lean/MAP/Encounter.lean","theorem":"MAP.Encounter.receiptReport"}},
+    {"id":"lean.encounter.successiveOdds","status":"mechanically_proved","statement":"With conditional joint-mass recursions the odds factor across the observed prefix. Probabilistic interpretation requires calibrated likelihoods and supported conditioning events.","source":{"path":"lean/MAP/Encounter.lean","theorem":"MAP.Encounter.successiveOdds"}},
+    {"id":"lean.encounter.stableVulnerability","status":"counterexample","statement":"Mutual loss is unilaterally feasible in an example with zero realized loss at a Nash profile.","source":{"path":"lean/MAP/Encounter.lean","theorem":"MAP.Encounter.stableVulnerability"}},
+    {"id":"lean.encounter.opposedGoods","status":"counterexample","statement":"A single command change admits opposed directional assessments. Mixed assessments escape the three test-time predicates by mixedOutside.","source":{"path":"lean/MAP/Encounter.lean","theorem":"MAP.Encounter.opposedGoods"}},
     {
       "id": "principia.test_time_band_correction",
       "status": "proposed_correction",
