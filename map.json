@@ -17,7 +17,23 @@
     "open_obligation": "A source correspondence or derivation required for a stronger claim remains unresolved.",
     "interpretation": "Explanatory synthesis rather than a source-level theorem."
   },
+  "certified_transport": [
+    {"map":"MAP.Encounter.prescribedPlay","types":"joint state to joint state","role":"stage play under prescribed policies reproduces physical covenant update","loss":"exact","scope":"prescribed feasible actions"},
+    {"map":"MAP.Encounter.receiptReport","types":"histories to retained records to real contrasts","role":"report the matched physical consequence through the evidence quotient","loss":"quotient","scope":"constant on record fibers"},
+    {"map":"MAP.Consequence.pullback","types":"local views to local views with fixed history and command types","role":"exact decoding preserves task capacity","loss":"exact","scope":"commutation on specified histories"},
+    {"map":"MAP.Consequence.incompatibleFiber","types":"history pair and feasible local commands","role":"obstruct decoding of task-relevant distinctions","loss":"quotient","scope":"one shared fiber with incompatible commands"},
+    {"map":"MAP.CovenantDynamics.noBalancedConjugacy","types":"real linear state operators","role":"obstruct exact identification of cross-reflection with balanced internal closure","loss":"exact","scope":"obstruction to the proposed transport"},
+    {"map":"MAP.Recovery.linearWitness","types":"real plane endomorphisms","role":"projection, drift and connection commutators in coordinates","loss":"exact","scope":"finite operator witness"},
+    {"map":"MAP.Recovery.consequentialDrift","types":"real plane states to projected views and Boolean commands","role":"latent distinctions can become actionable","loss":"interpretive","scope":"relation to Grace; the plane calculation itself is exact"},
+    {"map":"MAP.Recovery.finiteGrace","types":"real plane states, real identity score and partial reflection","role":"threshold preservation, basin access and deterministic reentry","loss":"projective","scope":"single-atom kernel and discrete regulation; geometric and stochastic generality omitted"},
+    {"map":"MAP.Recovery.trackingBound","types":"time-indexed product states on a common metric","role":"track evolving fixed points","loss":"projective","scope":"discrete common-space contraction specialization"}
+  ],
   "claims": [
+    {"id":"lean.recovery.consequentialDrift","status":"mechanically_proved","statement":"Discrete drift exposes a hidden sign task; prior physical projection eliminates that option.","source":{"path":"lean/MAP/Recovery.lean","theorem":"MAP.Recovery.consequentialDrift"}},
+    {"id":"lean.recovery.trackingBound","status":"mechanically_proved","statement":"Uniform contractivity and bounded fixed-point movement give a finite tracking bound.","source":{"path":"lean/MAP/Recovery.lean","theorem":"MAP.Recovery.trackingBound"}},
+    {"id":"lean.recovery.finiteGrace","status":"mechanically_proved","statement":"A proposed single-atom realization has undefined ordinary reflection at the input, satisfies the identity cutoff, reaches a fixed center by a separate basin flow and admits deterministic reflection at the Grace endpoint.","source":{"path":"lean/MAP/Recovery.lean","theorem":"MAP.Recovery.finiteGrace"}},
+    {"id":"lean.recovery.repairChangesDomain","status":"mechanically_proved","statement":"A finite example enters a revised reciprocity domain while retaining the breach coordinate and preserving the identity cutoff.","source":{"path":"lean/MAP/Recovery.lean","theorem":"MAP.Recovery.repairChangesDomain"}},
+    {"id":"lean.recovery.irreversibleAfterThreshold","status":"mechanically_proved","statement":"Uniform deterioration and a necessary reentry margin imply permanent reentry loss along the specified orbit.","source":{"path":"lean/MAP/Recovery.lean","theorem":"MAP.Recovery.irreversibleAfterThreshold"}},
     {"id":"lean.encounter.discriminatingComparison","status":"mechanically_proved","statement":"Rivals with identical ordinary views give equal odds before and after a supported ordinary record. Under matched suppression a record more likely under the receipt mechanism increases its odds. noisyReceiptExample realizes both conditions.","source":{"path":"lean/MAP/Encounter.lean","theorem":"MAP.Encounter.discriminatingComparison"}},
     {"id":"lean.encounter.prescribedPlay","status":"mechanically_proved","statement":"Feasible prescribed message policies reproduce the covenant transition.","source":{"path":"lean/MAP/Encounter.lean","theorem":"MAP.Encounter.prescribedPlay"}},
     {"id":"lean.encounter.acquisitionWitness","status":"mechanically_proved","statement":"Matched task acquisition implies a case with a unit realized binary score gain.","source":{"path":"lean/MAP/Encounter.lean","theorem":"MAP.Encounter.acquisitionWitness"}},
@@ -28,7 +44,7 @@
     {
       "id": "principia.test_time_band_correction",
       "status": "proposed_correction",
-      "statement": "Apply exhaustiveness to the directional sign pair at a fixed observer test. Require separate consequential, causal, and viability premises for regime ascription.",
+      "statement": "The source spectral theorem concerns the enacted branch operator. The test-time sign partition concerns directional outcomes. Connecting them requires a separate correspondence.",
       "source": {"book": "V", "labels": ["theorem:bk5_map_mad_mas_trichotomy"], "path": "lean/MAP/TestTime.lean"}
     },
     {
