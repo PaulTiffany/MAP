@@ -40,3 +40,17 @@ The full challenge is derived from the frozen elaborated environment. This tests
 Use the checkpoint's Lean 4.31.0 artifacts and pinned Mathlib dependencies. Rebuild the pinned Export library on the same platform as the module artifacts. Add its library directory and the checkpoint's artifact directories to LEAN_PATH. Run lean --run Main.lean MAP -- followed by the ordered names from Audit.lean. Capture stdout as raw bytes and stderr separately. Verify the proof hash and the exact target and axiom sets. To form the challenge, resolve exported name indices and replace only the manifest theorem records with axiom records containing the existing name, levelParams and type fields and isUnsafe set to false. Run the altered-type control separately.
 
 Run each of con-ron and con-leche with --verified --jobs=2 -- proof.ndjson, then with --verified --jobs=2 --compare -- challenge.ndjson proof.ndjson. Check the individual justified names and the exit status. For nanoda, use two threads, natural-number and string extensions, a strict allowlist of the three axioms, and a 256 MiB per-thread stack setting. Run leanchecker --fresh MAP and lean Audit.lean under the pinned toolchain. Release records include the report and registry; generated proof streams and diagnostic logs remain local.
+
+## Increment for consequential development and retention
+
+The additional selection comprises all seven theorems in [DevelopmentAudit.lean](lean/DevelopmentAudit.lean) followed by all seven in [RetentionAudit.lean](lean/RetentionAudit.lean). The source Git blobs are b141395ca46e3d09a293e8d4b06ab5656154d3f1 for Development and b976c6f99c317dc52eb870da213ced1845531449 for Retention. These are independent checks of the 14 named theorems and their dependency closures. The first 80 retain their original checkpoint and report.
+
+Lean 4.31.0 compiled the integrated entry point. The ordinary audit reported no axioms for interruptionLoss, declineRetains and controlledRevision. The aggregate proof export contained only propext, Classical.choice and Quot.sound. The pinned native exporter reproduced the fixture hash above. The proof stream used 35,511,391 bytes.
+
+Both con-ron and con-leche accepted 8,184 declarations in verified mode and justified the exact 14 target types in the challenge. Each rejected the altered type of pointwiseExitInsufficient (replaced by the type of declineRetains) with exit 1 and a type-mismatch diagnostic. Nanoda accepted 8,910 declarations under the strict three-axiom allowlist, with zero typechecker errors and one axiom pretty-printer diagnostic. The distinct counts follow each kernel's accounting.
+
+| Stream | SHA-256 |
+|---|---|
+| Proof | 7aaa896f95ac591105f7fdcf6a63b5202e849110cadb9404f18725cccf902b04 |
+| Matching challenge | 0752c5e5f480445b0288f9c92543688f393663523e5c8e708e92aaf904fd0b7e |
+| Altered challenge | 6f797e71722324e4548423c7ae94da4df57b670c82015f95962039de51a40bd3 |
