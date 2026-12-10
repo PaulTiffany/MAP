@@ -23,13 +23,13 @@ It does **not** assume cooperation automatically wins. The formal work studies w
 
 The scene now lives at the project root; its former demo route is removed. The previous home experience remains in Git history. The research records below are preserved independently of this interface experiment.
 
-**[Formal core](FORMAL.md)** · **[Provenance](PROVENANCE.md)** · **[Machine-readable MAP](map.json)**
+### Formal mathematics
 
-> **Advantage is not enough. Progress has to transfer through the dynamics.**
+The independently assured Lean core includes a covenant in which two bounded participants acquire distinct consequential capabilities through reciprocal exchange while preserving individual viability. The same covenant supplies informative tests of the Other's causal contribution. This is a finite realization of MAP. Sustained reciprocal progress remains open.
 
-A mechanically checked Lean model proves a MAP population converges under a persistent quantitative advantage *and* a contraction that excludes hidden non-MAP inflow. It also proves that increasing drift alone is insufficient, and that advantage with replenishing non-MAP inflow can fail to converge.
+A separate population result gives convergence under a persistent quantitative advantage and the specified contraction. Its counterexamples show how increasing drift or replenishing non-MAP inflow can prevent convergence.
 
-**[Read the Lean source](https://github.com/PaulTiffany/sketched/blob/4854e71ae062eb246c9bc7ee5f663c8d34104286/verification/lean/ForcingAnalysis/ForcingAnalysis/Book5ConvergenceMAP.lean)**
+[Formal core](FORMAL.md) · [Independent assurance](ASSURANCE.md) · [Lean reciprocal witness](lean/MAP/ReciprocalExample.lean) · [Provenance](PROVENANCE.md) · [Claim registry](map.json)
 
 ---
 
