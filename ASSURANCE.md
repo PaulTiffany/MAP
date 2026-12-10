@@ -1,0 +1,42 @@
+# Independent assurance of the first MAP core
+
+The mathematical checkpoint is **e0af07005280238bc66dc563fd7bd3251ad04bf5**. The target manifest is the 80 distinct names in [lean/Audit.lean](lean/Audit.lean) at that checkpoint. Assurance covers those declarations and their exported transitive dependencies. The pre-Recovery checkpoint is d2ff2a4.
+
+## Export diagnosis
+
+The earlier WSL invocations pointed at Windows build artifacts and returned exit 1 with zero bytes of NDJSON. Their tool sessions emitted no diagnostic text and did not retain a separate stderr file or the inner process status. These failures occurred before an independent kernel received an export. The available evidence does not isolate an artifact header error, resource limit, or other internal cause for those particular invocations.
+
+The existing Linux-native control, ForcingKernel.Sieve.ext, exported successfully on Lean 4.31.0 with empty stderr. Its 2,000 lines matched the previously recorded SHA-256 f4cb3fc9ca546d27ab53c58b754ae0dea7e79a79bc8dd0c65e0995e7037b0b0a. Verified con-ron and con-leche each accepted the proof and its matching source-authored challenge. Both rejected the deliberately altered challenge with exit 1 and a different-type diagnostic. Nanoda accepted the control with the strict allowlist. The Linux environment reported 9.7 GiB RAM, 8.9 GiB available at inspection, and 4 GiB swap. The Windows volume had 48 GiB available.
+
+The economical fix was to build only the pinned exporter library natively for Windows and run its Main.lean with Lean 4.31.0 against the existing Windows artifacts. The Windows control reproduced the same hash. The full selection exported in about 77 seconds with exit 0 and empty stderr. Its NDJSON is portable and the WSL checkers consumed it directly. The native Windows replay of MAP via leanchecker --fresh MAP returned exit 0 with no output. Replay and export are separate results.
+
+## Toolchain and coverage
+
+| Instrument | Revision or runtime | Result |
+|---|---|---|
+| Lean and native leanchecker | 4.31.0, 68218e876d2a38b1985b8590fff244a83c321783 | Integrated build at the checkpoint, native fresh replay exit 0, ordinary axiom audit of 80 targets |
+| lean4export | 8554815c2dc6b7abe99ec1f08849c9759ba77947, export format 3.1.0 | All 80 targets present as theorem entries in the proof export |
+| con-ron | 365241b8ac6ad82d676d0ea84ae0ed1f6ae216d6 | Verified proof acceptance, 17,089 declarations, exit 0. Statement comparison justified the exact 80 target names. Altered type rejected, exit 1. |
+| con-leche | f619b39396be03e2a51ee96aa9ff20f9df6f3b78 | Verified proof acceptance, 17,089 declarations, exit 0. Statement comparison justified the exact 80 target names. Altered type rejected, exit 1. |
+| nanoda | 7aa17cf6d5aca6a298db935f5a317076db2d1e25 | 18,323 declarations, no typechecker errors, exit 0 under a strict axiom allowlist. Its axiom pretty-printer emitted a diagnostic. |
+| lean4lean | Installed replay builds for Lean 4.34.1 and 4.36.0 | Outside this 4.31.0 replay because the available builds require version-compatible artifacts. |
+
+Checker counts reflect their respective declaration accounting. The proof export contains 1,498,570 NDJSON lines, including 11,853 theorem entries and expression and name tables. Independent checker peak resident memory for successful proof and comparison runs ranged from 92,736 to 243,392 KiB. Each successful check took under eight seconds. The exporter and checker artifacts belong to the verification environment.
+
+## Axioms and statement fidelity
+
+The ordinary audit and proof-export inspection found only propext, Classical.choice, and Quot.sound. Nanoda used exactly that allowlist with hard failure on any other axiom. Con-ron and con-leche checked the proof export in verified mode. Both also compared a separate challenge stream against that proof stream. For each manifest name the challenge retains the exact exported name, universe parameters and elaborated type, and replaces the theorem entry with a placeholder axiom. The proof stream retains the theorem body. The comparison matched all 80 names. Both comparators rejected the full challenge after the type of MAP.ReciprocalExample.completedReceipt was replaced with the type of MAP.ReciprocalExample.reciprocalMAP.
+
+The full challenge is derived from the frozen elaborated environment. This tests statement identity through the export and independent comparison paths. Faithfulness to Principia remains the separate mathematical correspondence review in [FORMAL.md](FORMAL.md).
+
+| Stream | SHA-256 |
+|---|---|
+| Proof | ae45635719ed3bc91e7cb4b4ed2923af342dcf99d51035445eff0b3dc72eb093 |
+| Matching challenge | 074f7e316915cbc7a489ccb6fddaec12bfcd9b528e970843a1689822233ba696 |
+| Altered challenge | 59932acc64c0e20dd0d045ac257776bf99c4114db616f091a73109c4bc5b88a3 |
+
+## Reproduction outline
+
+Use the checkpoint's Lean 4.31.0 artifacts and pinned Mathlib dependencies. Rebuild the pinned Export library on the same platform as the module artifacts. Add its library directory and the checkpoint's artifact directories to LEAN_PATH. Run lean --run Main.lean MAP -- followed by the ordered names from Audit.lean. Capture stdout as raw bytes and stderr separately. Verify the proof hash and the exact target and axiom sets. To form the challenge, resolve exported name indices and replace only the manifest theorem records with axiom records containing the existing name, levelParams and type fields and isUnsafe set to false. Run the altered-type control separately.
+
+Run each of con-ron and con-leche with --verified --jobs=2 -- proof.ndjson, then with --verified --jobs=2 --compare -- challenge.ndjson proof.ndjson. Check the individual justified names and the exit status. For nanoda, use two threads, natural-number and string extensions, a strict allowlist of the three axioms, and a 256 MiB per-thread stack setting. Run leanchecker --fresh MAP and lean Audit.lean under the pinned toolchain. Release records include the report and registry; generated proof streams and diagnostic logs remain local.

@@ -28,6 +28,22 @@
     {"map":"MAP.Recovery.finiteGrace","types":"real plane states, real identity score and partial reflection","role":"threshold preservation, basin access and deterministic reentry","loss":"projective","scope":"single-atom kernel and discrete regulation; geometric and stochastic generality omitted"},
     {"map":"MAP.Recovery.trackingBound","types":"time-indexed product states on a common metric","role":"track evolving fixed points","loss":"projective","scope":"discrete common-space contraction specialization"}
   ],
+  "assurance": {
+    "checkpoint": "e0af07005280238bc66dc563fd7bd3251ad04bf5",
+    "scope": "80 named declarations in lean/Audit.lean and their exported transitive dependencies",
+    "report": "ASSURANCE.md",
+    "proof_export_sha256": "ae45635719ed3bc91e7cb4b4ed2923af342dcf99d51035445eff0b3dc72eb093",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"],
+    "independent_kernel_acceptance": ["con-ron", "con-leche", "nanoda"],
+    "statement_comparison": "Verified con-ron and con-leche justified the exact 80 elaborated target types and rejected the altered completedReceipt type.",
+    "native_replay": "Lean 4.31.0 leanchecker exit 0"
+  },
+  "open_research": [
+    "Sustained reciprocal progress through renewed opportunities for consequential acquisition.",
+    "Spectral and energetic correspondence for the enacted covenant operator.",
+    "The relationship between dyadic MAP and evolutionary stability.",
+    "Whether reciprocal interaction increases the capacity for consequentially informative tests, including statistical power under explicit rival hypotheses and resource constraints."
+  ],
   "claims": [
     {"id":"lean.example.reciprocalMAP","status":"mechanically_proved","statement":"One enacted Boolean covenant realizes distinct local goods and passes both individual viability checks. Both capacities fail before exchange and under directional silence.","source":{"path":"lean/MAP/ReciprocalExample.lean","theorem":"MAP.ReciprocalExample.reciprocalMAP"}},
     {"id":"lean.example.reciprocalEvidence","status":"mechanically_proved","statement":"The same enacted profile and directional suppression distinguish receipt dependence from an endogenous rival under a noisy retained record model.","source":{"path":"lean/MAP/ReciprocalExample.lean","theorem":"MAP.ReciprocalExample.reciprocalEvidence"}},

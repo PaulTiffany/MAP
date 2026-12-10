@@ -159,7 +159,7 @@ This changes the scope of the original Book V exhaustiveness claim. The proved p
 | Observer-relative correction to the Book V band | [directionalPartition and warrantedExclusive](lean/MAP/TestTime.lean) | Checked partition and conditional ascription for the proposed test-time definitions. Score calibration, matched comparison and viability evidence are supplied by the application. |
 | Zero progress versus loss through imposed equivalence | [masOfCommonCode](lean/MAP/TestTime.lean) | Checked sufficient condition using two actionable fiber-loss witnesses. |
 
-The integrated Lean 4.31.0 build used pinned cached Mathlib dependencies. Audit.lean checks the selected declarations for their axiom dependencies. Comprehensive independent assurance remains open.
+The integrated Lean 4.31.0 build used pinned cached Mathlib dependencies. Audit.lean checks the selected declarations for their axiom dependencies. The 80-declaration selection and its exported closures passed independent assurance at the scope checkpoint. [Verification report](ASSURANCE.md)
 
 ## Strategic encounters and acquired assurance
 
@@ -219,3 +219,13 @@ The constructed assessment excludes the existing negative antagonism and imposed
 | Population convergence | The proved share convergence uses persistent relative advantage with the specified normalized update. The existing counterexamples show why drift or a fitness gap with an opposing inflow is insufficient. A derivation from dyadic exchange to that population update remains open. |
 
 The Recovery results cover a local maintenance option. Grace preserves the second coordinate at its endpoint. The subsequent constant basin flow discards it. A memory-preserving repair trajectory needs a separate preservation argument. Geometric Grace, general collapse and maximal freedom lie outside this MAP scope.
+
+## First formal release scope
+
+| Category | Scope |
+|---|---|
+| Established MAP mathematics | The independently checked core includes the test-time distinctions and integrated reciprocal witness. One enacted covenant realizes finite bilateral acquisition and makes a consequential causal test available in both directions. Its idempotence expresses completion of that acquisition. The MAS ascription separately requires consequential loss through imposed similarity. |
+| Principia correspondence | Exact transports identify operations within the specified types and domains. Conditional transports expose the hypotheses needed for their conclusions. Quotient transports expose merged distinctions. Projective transports retain selected structure, and interpretive transports carry structural roles. The registry identifies which claims use these correspondences. The enacted branch spectrum and test-time assessments remain distinct objects. |
+| Open research | Sustained reciprocal progress requires a justified account of renewed opportunities. General spectral and energetic correspondence and the relationship between dyadic MAP and evolutionary stability remain open. |
+
+An April 29, 2025 research direction during MAP's development for Book V was to ground relevant parameters in the statistical power of hypothesis testing. Posterior causal confidence is one instrument available to a bounded Observer. A future question is whether reciprocal interaction increases each participant's capacity to design and enact consequentially informative tests, with power evaluated against specified alternatives and resource constraints. The present release establishes a finite witness and leaves this question open.
