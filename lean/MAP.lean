@@ -21,3 +21,5 @@ import MAP.ReciprocalExample
 import MAP.Development
 import MAP.Retention
 import MAP.Reserve
+import MAP.NoisyReserve
+import MAP.Continuation

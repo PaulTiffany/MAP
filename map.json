@@ -46,7 +46,12 @@
   ],
   "development_audit": {"manifest":"lean/DevelopmentAudit.lean","scope":"Seven development theorems independently checked together with the seven retention theorems. See ASSURANCE.md."},
   "retention_audit": {"manifest":"lean/RetentionAudit.lean","report":"ASSURANCE.md","combined_targets":14,"proof_export_sha256":"7aaa896f95ac591105f7fdcf6a63b5202e849110cadb9404f18725cccf902b04"},
+  "reserve_audit": {"manifest":"lean/ReserveAudit.lean","targets":7,"report":"ASSURANCE.md"},
+  "continuation_audit": {"manifest":"lean/ContinuationAudit.lean","targets":3,"report":"ASSURANCE.md"},
   "claims": [
+    {"id":"lean.continuation.optimalRisk","status":"mechanically_proved","statement":"Under a fair bit and binary symmetric noise with reliability between one half and one, following the signal minimizes expected unit loss among randomized binary decisions.","source":{"path":"lean/MAP/NoisyReserve.lean","theorem":"MAP.NoisyReserve.optimalRisk"}},
+    {"id":"lean.continuation.supportThreshold","status":"mechanically_proved","statement":"Against every positive-mass history the least deterministic guaranteed reserve is one below perfect reliability and zero at perfect reliability.","source":{"path":"lean/MAP/NoisyReserve.lean","theorem":"MAP.NoisyReserve.supportThreshold"}},
+    {"id":"lean.continuation.reciprocalMenu","status":"mechanically_proved","statement":"One local routing policy protects all subsequent entry requirements up to the initial balance after receipt. Under matched silence each entry needs one additional unit of buffer.","source":{"path":"lean/MAP/Continuation.lean","theorem":"MAP.Continuation.reciprocalMenu"}},
     {"id":"lean.reserve.guaranteeIff","status":"mechanically_proved","statement":"A fixed fee and binary nonnegative mismatch loss give exact guaranteed-budget feasibility on a nonempty history space.","source":{"path":"lean/MAP/Reserve.lean","theorem":"MAP.Reserve.guaranteeIff"}},
     {"id":"lean.reserve.acquisitionThresholds","status":"mechanically_proved","statement":"Absolute acquisition changes the required reserve from the silent fee plus mismatch loss to the received fee.","source":{"path":"lean/MAP/Reserve.lean","theorem":"MAP.Reserve.acquisitionThresholds"}},
     {"id":"lean.reserve.hiddenExitThresholds","status":"mechanically_proved","statement":"With hidden route and unit loss the least guaranteed reserve is one; revealing the route reduces it to zero.","source":{"path":"lean/MAP/Reserve.lean","theorem":"MAP.Reserve.hiddenExitThresholds"}},
