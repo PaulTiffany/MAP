@@ -47,8 +47,9 @@
   "development_audit": {"manifest":"lean/DevelopmentAudit.lean","scope":"Seven development theorems independently checked together with the seven retention theorems. See ASSURANCE.md."},
   "retention_audit": {"manifest":"lean/RetentionAudit.lean","report":"ASSURANCE.md","combined_targets":14,"proof_export_sha256":"7aaa896f95ac591105f7fdcf6a63b5202e849110cadb9404f18725cccf902b04"},
   "reserve_audit": {"manifest":"lean/ReserveAudit.lean","targets":7,"report":"ASSURANCE.md"},
-  "continuation_audit": {"manifest":"lean/ContinuationAudit.lean","targets":3,"report":"ASSURANCE.md"},
+  "continuation_audit": {"manifest":"lean/ContinuationAudit.lean","independently_checked_targets":3,"ordinary_audit_targets":4,"report":"ASSURANCE.md"},
   "claims": [
+    {"id":"lean.continuation.receiptDefersCommitment","status":"mechanically_proved","statement":"Each late choice is attainable in silence, but a single locally chosen preparation preserves both choices only after receipt in the specified covenant and preparation technology.","source":{"path":"lean/MAP/Continuation.lean","theorem":"MAP.Continuation.receiptDefersCommitment"}},
     {"id":"lean.continuation.optimalRisk","status":"mechanically_proved","statement":"Under a fair bit and binary symmetric noise with reliability between one half and one, following the signal minimizes expected unit loss among randomized binary decisions.","source":{"path":"lean/MAP/NoisyReserve.lean","theorem":"MAP.NoisyReserve.optimalRisk"}},
     {"id":"lean.continuation.supportThreshold","status":"mechanically_proved","statement":"Against every positive-mass history the least deterministic guaranteed reserve is one below perfect reliability and zero at perfect reliability.","source":{"path":"lean/MAP/NoisyReserve.lean","theorem":"MAP.NoisyReserve.supportThreshold"}},
     {"id":"lean.continuation.reciprocalMenu","status":"mechanically_proved","statement":"One local routing policy protects all subsequent entry requirements up to the initial balance after receipt. Under matched silence each entry needs one additional unit of buffer.","source":{"path":"lean/MAP/Continuation.lean","theorem":"MAP.Continuation.reciprocalMenu"}},

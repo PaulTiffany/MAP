@@ -49,4 +49,40 @@ theorem reciprocalMenu (code : Bool → Bool) (hi : Function.Injective code)
       unfold charge affordable
       split <;> linarith
 
+/-- Commit immediately, or attempt to preserve both later choices using
+a route that must match the context. -/
+inductive Preparation
+  | commit (choice : Bool)
+  | flexible (route : Bool)
+
+def permits (context : Bool) (preparation : Preparation) (later : Bool) : Prop :=
+  match preparation with
+  | .commit choice => choice = later
+  | .flexible route => route = context
+
+/-- Each terminal choice is attainable even under silence. A policy that
+preserves both must choose before learning which choice will be wanted. -/
+theorem receiptDefersCommitment (code : Bool → Bool) (hi : Function.Injective code) :
+    let d := direction code
+    let actual : Access Case Preparation :=
+      ⟨d.actual.View, d.actual.read, fun q => .flexible (d.actual.enact q)⟩
+    let silent : Access Case Preparation :=
+      ⟨d.reference.View, d.reference.read, fun _ => .commit false⟩
+    (∀ g, Can silent (fun h c => permits (code h.2) c g)) ∧
+    Realizes actual (fun h c => ∀ g, permits (code h.2) c g) ∧
+    ¬ Can silent (fun h c => ∀ g, permits (code h.2) c g) := by
+  dsimp only
+  refine ⟨fun g => ⟨fun _ => .commit g, fun _ => rfl⟩, ?_, ?_⟩
+  · intro h g
+    exact (directionalGain code hi).2.2.1 h
+  · apply incompatibleFiber _ _ (false,true) (false,false) rfl
+    intro c good bad
+    cases c with
+    | commit choice =>
+      have impossible : true = false := (good true).symm.trans (good false)
+      cases impossible
+    | flexible route =>
+      have impossible : true = false := hi ((good false).symm.trans (bad false))
+      cases impossible
+
 end MAP.Continuation

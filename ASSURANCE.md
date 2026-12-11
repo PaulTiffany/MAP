@@ -63,6 +63,10 @@ SHA-256 digests for the proof, matching challenge and altered challenge are resp
 
 ## Noisy reserve and continuation increment
 
-Lean 4.31.0 compiled the integrated entry point. All three declarations in [ContinuationAudit.lean](lean/ContinuationAudit.lean) passed the ordinary audit and independent checking. The proof export contained propext, Classical.choice and Quot.sound. Both verified comparators accepted 7,923 declarations, justified all three target types, and rejected the altered supportThreshold type. Nanoda accepted 8,638 declarations with zero typechecker errors and one axiom pretty-printer diagnostic.
+Lean 4.31.0 compiled the integrated entry point. The original three declarations in [ContinuationAudit.lean](lean/ContinuationAudit.lean) passed the ordinary audit and independent checking. The proof export contained propext, Classical.choice and Quot.sound. Both verified comparators accepted 7,923 declarations, justified all three target types, and rejected the altered supportThreshold type. Nanoda accepted 8,638 declarations with zero typechecker errors and one axiom pretty-printer diagnostic.
 
 SHA-256 digests for the proof, matching challenge and altered challenge are respectively ade67d5f7cd3605d26cd709ea23ac6a5ff0abf2b9109b196c205acc01dd72db1, 2ed070b541fb7ec5f58d9802aafcf598a3232eab5e78c6fb55ebf72d8652ae8c and dfc4d4d1ee260097500e0babde3ab42b863ba5cdbcc5ccbf5d643da04ece0a0d.
+
+## Deferred commitment increment
+
+Lean 4.31.0 compiled the updated Continuation module. Its ordinary axiom audit includes receiptDefersCommitment alongside the three earlier targets. The deferred-commitment theorem is outside the recorded independent export.
