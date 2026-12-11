@@ -70,3 +70,7 @@ SHA-256 digests for the proof, matching challenge and altered challenge are resp
 ## Deferred commitment increment
 
 Lean 4.31.0 compiled the updated Continuation module. Its ordinary axiom audit includes receiptDefersCommitment alongside the three earlier targets. The deferred-commitment theorem is outside the recorded independent export.
+
+## Discretion complex increment
+
+The new module and integrated entry point compile on Lean 4.31.0 using the pinned Mathlib simplicial-complex API. The three declarations in [DiscretionAudit.lean](lean/DiscretionAudit.lean) have an ordinary axiom audit. They are outside the independent export. The module produces a harmless unused-simp-argument warning in the finite face count.
