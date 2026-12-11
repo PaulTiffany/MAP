@@ -54,3 +54,9 @@ Both con-ron and con-leche accepted 8,184 declarations in verified mode and just
 | Proof | 7aaa896f95ac591105f7fdcf6a63b5202e849110cadb9404f18725cccf902b04 |
 | Matching challenge | 0752c5e5f480445b0288f9c92543688f393663523e5c8e708e92aaf904fd0b7e |
 | Altered challenge | 6f797e71722324e4548423c7ae94da4df57b670c82015f95962039de51a40bd3 |
+
+## Reserve increment
+
+All seven declarations in [ReserveAudit.lean](lean/ReserveAudit.lean) passed the ordinary audit and independent checking with the pinned instruments above. Verified con-ron and con-leche each accepted 6,927 declarations, matched the seven selected types, and rejected the altered expectedChargeAndPower type. Nanoda accepted 7,601 declarations with zero typechecker errors and one axiom pretty-printer diagnostic. The export used only propext, Classical.choice and Quot.sound.
+
+SHA-256 digests for the proof, matching challenge and altered challenge are respectively ad71976a709b99d05f7998797d3fd0cbf04bdd1de9baff80f727060a0fe5cad7, 55a68401f808ec621ab1bc784f8c3ae6e14698631d5c5e22eb83382595d12b1d and f76ca3119e530adcb83751f14952f0df5960c9e8b42c8cadc8f5e85557c657f4.
