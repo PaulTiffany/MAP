@@ -74,3 +74,7 @@ Lean 4.31.0 compiled the updated Continuation module. Its ordinary axiom audit i
 ## Discretion complex increment
 
 The new module and integrated entry point compile on Lean 4.31.0 using the pinned Mathlib simplicial-complex API. The three declarations in [DiscretionAudit.lean](lean/DiscretionAudit.lean) have an ordinary axiom audit. They are outside the independent export. The module produces a harmless unused-simp-argument warning in the finite face count.
+
+## Renewal increment
+
+The seven targets in [RenewalAudit.lean](lean/RenewalAudit.lean) have an ordinary Lean 4.31.0 axiom audit. They are outside the recorded independent exports. The renewal module uses the existing Mathlib fixed-point API.

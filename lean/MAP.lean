@@ -24,3 +24,4 @@ import MAP.Reserve
 import MAP.NoisyReserve
 import MAP.Continuation
 import MAP.Discretion
+import MAP.Renewal
