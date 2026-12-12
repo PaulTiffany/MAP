@@ -102,3 +102,7 @@ Lean 4.31.0 compiled ConsequentialReach and the integrated entry point. The seve
 ### Reportability and authority follow-up
 
 The updated ConsequentialReach module compiled on Lean 4.31.0. The ordinary audit now covers eight targets, including reportWithoutAuthority, which reports propext, Classical.choice and Quot.sound. This new target is outside the independent exports.
+
+## Operative significance increment
+
+Lean 4.31.0 compiled Operative and the integrated entry point. Both targets in [OperativeAudit.lean](lean/OperativeAudit.lean) passed the ordinary audit with no axiom dependencies. This increment is outside the recorded independent exports.

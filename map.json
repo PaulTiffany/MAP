@@ -55,7 +55,10 @@
   "scale_audit": {"manifest":"lean/ScaleAudit.lean","ordinary_audit_targets":4,"report":"ASSURANCE.md"},
   "integration_audit": {"manifest":"lean/IntegrationAudit.lean","ordinary_audit_targets":4,"report":"ASSURANCE.md"},
   "consequential_reach_audit": {"manifest":"lean/ConsequentialReachAudit.lean","ordinary_audit_targets":8,"report":"ASSURANCE.md"},
+  "operative_audit": {"manifest":"lean/OperativeAudit.lean","ordinary_audit_targets":2,"report":"ASSURANCE.md"},
   "claims": [
+    {"id":"lean.operative.retentionAndUse","status":"mechanically_proved","statement":"The criterion remains reportable under silence. Receipt enables a later unprompted command. The same full record and attainable command can coexist with failure of the enacted subsidiary policy.","source":{"path":"lean/MAP/Operative.lean","theorem":"MAP.Operative.retentionAndUse"}},
+    {"id":"lean.operative.operativeTransport","status":"mechanically_proved","statement":"Exact decoding and preservation of the implemented command on comparison histories transport realized success.","source":{"path":"lean/MAP/Operative.lean","theorem":"MAP.Operative.operativeTransport"}},
     {"id":"lean.reach.reportWithoutAuthority","status":"mechanically_proved","statement":"In the hidden-exit model a constant affirmative report correctly identifies pointwise reachability, although no affordable policy can select the exit using the original record. Revealing the route bit enables an enacted affordable choice.","source":{"path":"lean/MAP/ConsequentialReach.lean","theorem":"MAP.ConsequentialReach.reportWithoutAuthority"}},
     {"id":"lean.reach.reachesIffLfp","status":"mechanically_proved","statement":"Finite existential reachability is exactly the least fixed point of the target and predecessor operator.","source":{"path":"lean/MAP/ConsequentialReach.lean","theorem":"MAP.ConsequentialReach.reachesIffLfp"}},
     {"id":"lean.reach.preservingRestricts","status":"mechanically_proved","statement":"Shrinking the allowed destination region can only shrink the finite reachability region.","source":{"path":"lean/MAP/ConsequentialReach.lean","theorem":"MAP.ConsequentialReach.preservingRestricts"}},
