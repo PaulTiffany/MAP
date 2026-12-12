@@ -62,7 +62,11 @@
   "solidarity_audit": {"manifest":"lean/SolidarityAudit.lean","ordinary_audit_targets":3,"report":"ASSURANCE.md"},
   "developmental_audit": {"manifest":"lean/DevelopmentalAudit.lean","ordinary_audit_targets":4,"report":"ASSURANCE.md"},
   "betrayal_audit": {"manifest":"lean/BetrayalAudit.lean","ordinary_audit_targets":6,"report":"ASSURANCE.md"},
+  "offer_audit": {"manifest":"lean/OfferedGraceAudit.lean","ordinary_audit_targets":3,"report":"ASSURANCE.md"},
   "claims": [
+    {"id":"lean.offer.matchedRecords","status":"mechanically_proved","statement":"A recipient that declines another delivery after receipt retains the same task information, with a separate supplied breach indicator.","source":{"path":"lean/MAP/OfferedGrace.lean","theorem":"MAP.OfferedGrace.matchedRecords"}},
+    {"id":"lean.offer.matchedThresholds","status":"mechanically_proved","statement":"Honored and betrayed offers with retained receipt have exact fee and fee-plus-damage thresholds; withholding retains a unit mismatch buffer.","source":{"path":"lean/MAP/OfferedGrace.lean","theorem":"MAP.OfferedGrace.matchedThresholds"}},
+    {"id":"lean.offer.lossWithoutOfferRegret","status":"mechanically_proved","statement":"Positive betrayal damage can increase the reserve requirement relative to honor while the betrayed offer still guarantees a good unavailable at the same reserve under withholding.","source":{"path":"lean/MAP/OfferedGrace.lean","theorem":"MAP.OfferedGrace.lossWithoutOfferRegret"}},
     {"id":"lean.betrayal.conditionalCost","status":"mechanically_proved","statement":"For the same offer, the honored balance minus the betrayed balance equals the extra repair charge.","source":{"path":"lean/MAP/Betrayal.lean","theorem":"MAP.Betrayal.conditionalCost"}},
     {"id":"lean.betrayal.expectedLoss","status":"mechanically_proved","statement":"The expected shortfall from the honored branch is probability times conditional repair cost in the binary mixture.","source":{"path":"lean/MAP/Betrayal.lean","theorem":"MAP.Betrayal.expectedLoss"}},
     {"id":"lean.betrayal.foreclosedBaseline","status":"mechanically_proved","statement":"A lower event loss can coexist with worse surviving resources and worse deficit against a common baseline.","source":{"path":"lean/MAP/Betrayal.lean","theorem":"MAP.Betrayal.foreclosedBaseline"}},

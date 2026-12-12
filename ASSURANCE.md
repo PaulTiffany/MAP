@@ -130,3 +130,7 @@ Lean 4.31.0 compiled Developmental and the integrated entry point. The four targ
 ## Betrayal-cost increment
 
 Lean 4.31.0 compiled Betrayal and the integrated entry point. The six targets in [BetrayalAudit.lean](lean/BetrayalAudit.lean) passed the ordinary audit, reporting only propext, Classical.choice and Quot.sound. This increment is outside the recorded independent exports.
+
+## Matched offer increment
+
+Lean 4.31.0 compiled OfferedGrace and the integrated entry point. The three targets in [OfferedGraceAudit.lean](lean/OfferedGraceAudit.lean) passed the ordinary audit, reporting only propext, Classical.choice and Quot.sound. This increment is outside the recorded independent exports.
