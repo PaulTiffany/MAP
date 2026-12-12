@@ -54,8 +54,9 @@
   "enactment_audit": {"manifest":"lean/EnactmentAudit.lean","ordinary_audit_targets":4,"report":"ASSURANCE.md"},
   "scale_audit": {"manifest":"lean/ScaleAudit.lean","ordinary_audit_targets":4,"report":"ASSURANCE.md"},
   "integration_audit": {"manifest":"lean/IntegrationAudit.lean","ordinary_audit_targets":4,"report":"ASSURANCE.md"},
-  "consequential_reach_audit": {"manifest":"lean/ConsequentialReachAudit.lean","ordinary_audit_targets":7,"report":"ASSURANCE.md"},
+  "consequential_reach_audit": {"manifest":"lean/ConsequentialReachAudit.lean","ordinary_audit_targets":8,"report":"ASSURANCE.md"},
   "claims": [
+    {"id":"lean.reach.reportWithoutAuthority","status":"mechanically_proved","statement":"In the hidden-exit model a constant affirmative report correctly identifies pointwise reachability, although no affordable policy can select the exit using the original record. Revealing the route bit enables an enacted affordable choice.","source":{"path":"lean/MAP/ConsequentialReach.lean","theorem":"MAP.ConsequentialReach.reportWithoutAuthority"}},
     {"id":"lean.reach.reachesIffLfp","status":"mechanically_proved","statement":"Finite existential reachability is exactly the least fixed point of the target and predecessor operator.","source":{"path":"lean/MAP/ConsequentialReach.lean","theorem":"MAP.ConsequentialReach.reachesIffLfp"}},
     {"id":"lean.reach.preservingRestricts","status":"mechanically_proved","statement":"Shrinking the allowed destination region can only shrink the finite reachability region.","source":{"path":"lean/MAP/ConsequentialReach.lean","theorem":"MAP.ConsequentialReach.preservingRestricts"}},
     {"id":"lean.reach.circuitPreservationGap","status":"mechanically_proved","statement":"The staged circuit reaches closure maintaining the source but cannot reach it while maintaining continuous receiver operation.","source":{"path":"lean/MAP/ConsequentialReach.lean","theorem":"MAP.ConsequentialReach.circuitPreservationGap"}},

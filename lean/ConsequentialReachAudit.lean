@@ -7,3 +7,4 @@ import MAP
 #print axioms MAP.ConsequentialReach.exactEditDistances
 #print axioms MAP.ConsequentialReach.renewableArrival
 #print axioms MAP.ConsequentialReach.reachReportable
+#print axioms MAP.ConsequentialReach.reportWithoutAuthority

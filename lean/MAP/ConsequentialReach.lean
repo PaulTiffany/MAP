@@ -139,4 +139,29 @@ theorem reachReportable (record : S → V) (step : S → S → Prop) (goal : Set
     refine ⟨fun v => ∃ x, record x = v ∧ Reaches step goal x, fun s => ?_⟩
     exact ⟨fun ⟨x, eq, reach⟩ => (constant x s eq).mp reach, fun reach => ⟨s, rfl, reach⟩⟩
 
+/-- A one-step target whose physical attainability is pointwise.
+The selected route must be paid for before reaching it. -/
+def exitStep (cost : H → C → ℝ) (balance : ℝ) (s t : Option H) : Prop :=
+  ∃ h c, s = some h ∧ t = none ∧ Retention.affordable balance (cost h c) 0
+
+/-- Exact reportability of a physical opportunity can coexist with an
+observation-fiber obstruction to exercising it. -/
+theorem reportWithoutAuthority :
+    let v : Consequence.Access (Bool × Bool) Bool := ⟨Bool, Prod.fst, id⟩
+    let cost := fun (h : Bool × Bool) (route : Bool) =>
+      if route = h.2 then (0 : ℝ) else 1
+    (∃ report : Bool → Prop, ∀ h,
+      report (v.read h) ↔ Reaches (exitStep cost 0) {none} (some h)) ∧
+    ¬ Consequence.Can v (fun h route => Retention.affordable 0 (cost h route) 0) ∧
+    (let revealed : Consequence.Access (Bool × Bool) Bool := ⟨Bool × Bool, id, Prod.snd⟩
+     Consequence.Realizes revealed (fun h route => Retention.affordable 0 (cost h route) 0)) := by
+  dsimp only
+  obtain ⟨_, available, impossible⟩ := Retention.pointwiseExitInsufficient
+  refine ⟨⟨fun _ => True, fun h => ⟨?_, fun _ => trivial⟩⟩, impossible, ?_⟩
+  · intro _
+    obtain ⟨route, ok⟩ := available h
+    exact .move ⟨h, route, rfl, rfl, ok⟩ (.hit (Set.mem_singleton _))
+  · intro h
+    simp [Retention.affordable]
+
 end MAP.ConsequentialReach
