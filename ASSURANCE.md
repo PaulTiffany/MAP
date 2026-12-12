@@ -114,3 +114,7 @@ Lean 4.31.0 compiled Revision and the integrated entry point. The three targets 
 ## Reconstitution increment
 
 Lean 4.31.0 compiled Reconstitution and the integrated entry point. All four targets in [ReconstitutionAudit.lean](lean/ReconstitutionAudit.lean) passed the ordinary audit with no axiom dependencies. This increment is outside the recorded independent exports.
+
+## Commitment increment
+
+Lean 4.31.0 compiled Commitment and the integrated entry point. The three targets in [CommitmentAudit.lean](lean/CommitmentAudit.lean) passed the ordinary audit with no axiom dependencies. This increment is outside the recorded independent exports.
