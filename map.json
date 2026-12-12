@@ -63,8 +63,9 @@
   "developmental_audit": {"manifest":"lean/DevelopmentalAudit.lean","ordinary_audit_targets":4,"report":"ASSURANCE.md"},
   "betrayal_audit": {"manifest":"lean/BetrayalAudit.lean","ordinary_audit_targets":6,"report":"ASSURANCE.md"},
   "offer_audit": {"manifest":"lean/OfferedGraceAudit.lean","ordinary_audit_targets":3,"report":"ASSURANCE.md"},
-  "uplift_audit": {"manifest":"lean/UpliftAudit.lean","ordinary_audit_targets":4,"report":"ASSURANCE.md"},
+  "uplift_audit": {"manifest":"lean/UpliftAudit.lean","ordinary_audit_targets":5,"report":"ASSURANCE.md"},
   "claims": [
+    {"id":"lean.uplift.incumbentAgreementMissesOther","status":"mechanically_proved","statement":"Receipt and matched silence agree on attainable success for every task on the incumbent local signal, while the Other-dependent task is attainable only with receipt.","source":{"path":"lean/MAP/Uplift.lean","theorem":"MAP.Uplift.incumbentAgreementMissesOther"}},
     {"id":"lean.uplift.directionalIff","status":"mechanically_proved","statement":"Exact reserve inequalities characterize affordability after receipt and breach with failure under matched directional silence, including the individual floor.","source":{"path":"lean/MAP/Uplift.lean","theorem":"MAP.Uplift.directionalIff"}},
     {"id":"lean.uplift.commonEncounter","status":"mechanically_proved","statement":"The two directional assessments arise from the same enacted delivery prefix with separate interventions suppressing each incoming direction.","source":{"path":"lean/MAP/Uplift.lean","theorem":"MAP.Uplift.commonEncounter"}},
     {"id":"lean.uplift.unequalMutualGain","status":"mechanically_proved","statement":"Both participants realize unequal directional reserve gains for distinct tasks with their individual floors covered.","source":{"path":"lean/MAP/Uplift.lean","theorem":"MAP.Uplift.unequalMutualGain"}},

@@ -65,4 +65,24 @@ theorem resilienceExtraction :
     (8 : ℤ) < (balances true true).1 + (balances true true).2 := by
   decide
 
+/-- The incumbent knows its own signal and can test any relation between
+that signal and its command. Those tests all agree about attainable
+success, even though a task involving the other's signal separates the
+interfaces. The agreed tests do not exhaust possible consequential goods. -/
+theorem incumbentAgreementMissesOther :
+    let d := direction id
+    (∀ good : Bool → Bool → Prop,
+      Can d.actual (fun h c => good h.1 c) ↔
+        Can d.reference (fun h c => good h.1 c)) ∧
+    Can d.actual (task id) ∧ ¬ Can d.reference (task id) := by
+  dsimp only
+  have gain := (directionalGain id (fun _ _ h => h)).2.2
+  refine ⟨?_, realized_can gain.1, gain.2.2⟩
+  intro good
+  constructor
+  · rintro ⟨p, works⟩
+    exact ⟨fun q => p (q.1, some false), fun h => works (h.1,false)⟩
+  · rintro ⟨p, works⟩
+    exact ⟨fun q => p (q.1, none), fun h => works h⟩
+
 end MAP.Uplift

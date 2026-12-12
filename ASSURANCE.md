@@ -138,3 +138,7 @@ Lean 4.31.0 compiled OfferedGrace and the integrated entry point. The three targ
 ## Mutual uplift increment
 
 Lean 4.31.0 compiled Uplift and the integrated entry point. The four targets in [UpliftAudit.lean](lean/UpliftAudit.lean) passed the ordinary audit, reporting only propext, Classical.choice and Quot.sound. The extraction countermodel depends on no axioms. This increment is outside the recorded independent exports.
+
+### Incumbent-scope follow-up
+
+Lean 4.31.0 compiled the updated Uplift module. The ordinary audit of its five targets reports only propext, Classical.choice and Quot.sound. The new scope theorem is outside the independent exports.
