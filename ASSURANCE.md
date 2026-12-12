@@ -110,3 +110,7 @@ Lean 4.31.0 compiled Operative and the integrated entry point. Both targets in [
 ## Revision increment
 
 Lean 4.31.0 compiled Revision and the integrated entry point. The three targets in [RevisionAudit.lean](lean/RevisionAudit.lean) passed the ordinary audit. Only incumbentVeto reports axiom dependencies, namely propext, Classical.choice and Quot.sound. This increment is outside the recorded independent exports.
+
+## Reconstitution increment
+
+Lean 4.31.0 compiled Reconstitution and the integrated entry point. All four targets in [ReconstitutionAudit.lean](lean/ReconstitutionAudit.lean) passed the ordinary audit with no axiom dependencies. This increment is outside the recorded independent exports.
