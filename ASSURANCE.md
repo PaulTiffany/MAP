@@ -106,3 +106,7 @@ The updated ConsequentialReach module compiled on Lean 4.31.0. The ordinary audi
 ## Operative significance increment
 
 Lean 4.31.0 compiled Operative and the integrated entry point. Both targets in [OperativeAudit.lean](lean/OperativeAudit.lean) passed the ordinary audit with no axiom dependencies. This increment is outside the recorded independent exports.
+
+## Revision increment
+
+Lean 4.31.0 compiled Revision and the integrated entry point. The three targets in [RevisionAudit.lean](lean/RevisionAudit.lean) passed the ordinary audit. Only incumbentVeto reports axiom dependencies, namely propext, Classical.choice and Quot.sound. This increment is outside the recorded independent exports.
