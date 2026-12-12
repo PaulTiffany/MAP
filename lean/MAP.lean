@@ -34,3 +34,4 @@ import MAP.Operative
 import MAP.Revision
 import MAP.Reconstitution
 import MAP.Commitment
+import MAP.Solidarity
