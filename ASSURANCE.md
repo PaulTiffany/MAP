@@ -82,3 +82,7 @@ The seven targets in [RenewalAudit.lean](lean/RenewalAudit.lean) have an ordinar
 ## Framing increment
 
 Lean 4.31.0 compiled the framing module and integrated entry point. The ten targets in [FramingAudit.lean](lean/FramingAudit.lean) passed the ordinary axiom audit. The only reported axioms were propext, Classical.choice and Quot.sound. These declarations are outside the recorded independent exports.
+
+## Enactment increment
+
+Lean 4.31.0 compiled Enactment and the integrated entry point. The four targets in [EnactmentAudit.lean](lean/EnactmentAudit.lean) passed the ordinary audit. The only reported axioms were propext and Quot.sound, and guardedReform depends on no axioms. This increment remains outside the recorded independent exports.

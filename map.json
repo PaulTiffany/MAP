@@ -51,7 +51,12 @@
   "discretion_audit": {"manifest":"lean/DiscretionAudit.lean","ordinary_audit_targets":3,"report":"ASSURANCE.md"},
   "renewal_audit": {"manifest":"lean/RenewalAudit.lean","ordinary_audit_targets":7,"report":"ASSURANCE.md"},
   "framing_audit": {"manifest":"lean/FramingAudit.lean","ordinary_audit_targets":10,"report":"ASSURANCE.md"},
+  "enactment_audit": {"manifest":"lean/EnactmentAudit.lean","ordinary_audit_targets":4,"report":"ASSURANCE.md"},
   "claims": [
+    {"id":"lean.enactment.precautionJustified","status":"mechanically_proved","statement":"The threat-based rule satisfies the exact immediate safety condition; exposed states require the guard.","source":{"path":"lean/MAP/Enactment.lean","theorem":"MAP.Enactment.precautionJustified"}},
+    {"id":"lean.enactment.guardFeedback","status":"mechanically_proved","statement":"In the stipulated feedback model guarding an exposed state secures current safety and creates the next exposure. Switching it off ends the next exposure but fails current safety.","source":{"path":"lean/MAP/Enactment.lean","theorem":"MAP.Enactment.guardFeedback"}},
+    {"id":"lean.enactment.locallySafeDiscretionLost","status":"mechanically_proved","statement":"The guard-only orbit stays safe at every step while maintaining exposure and exhausting both discretionary reserves.","source":{"path":"lean/MAP/Enactment.lean","theorem":"MAP.Enactment.locallySafeDiscretionLost"}},
+    {"id":"lean.enactment.guardedReform","status":"mechanically_proved","statement":"A guarded early reform at the same initial charge removes future exposure and preserves the optional activity. The charge for the first guard-only step closes the reform window.","source":{"path":"lean/MAP/Enactment.lean","theorem":"MAP.Enactment.guardedReform"}},
     {"id":"lean.framing.restraintUnique","status":"mechanically_proved","statement":"The attack-only game has unique pure mutual restraint under positive loss and initiation fee.","source":{"path":"lean/MAP/Framing.lean","theorem":"MAP.Framing.restraintUnique"}},
     {"id":"lean.framing.deterrencePreserved","status":"mechanically_proved","statement":"Holding participation fixed, restraint strictly dominates attack under the stated cost margin.","source":{"path":"lean/MAP/Framing.lean","theorem":"MAP.Framing.deterrencePreserved"}},
     {"id":"lean.framing.peaceEquilibria","status":"mechanically_proved","statement":"The expanded game has two peaceful pure equilibria when cost is positive and below one half.","source":{"path":"lean/MAP/Framing.lean","theorem":"MAP.Framing.peaceEquilibria"}},
