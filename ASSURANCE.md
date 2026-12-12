@@ -78,3 +78,7 @@ The new module and integrated entry point compile on Lean 4.31.0 using the pinne
 ## Renewal increment
 
 The seven targets in [RenewalAudit.lean](lean/RenewalAudit.lean) have an ordinary Lean 4.31.0 axiom audit. They are outside the recorded independent exports. The renewal module uses the existing Mathlib fixed-point API.
+
+## Framing increment
+
+Lean 4.31.0 compiled the framing module and integrated entry point. The ten targets in [FramingAudit.lean](lean/FramingAudit.lean) passed the ordinary axiom audit. The only reported axioms were propext, Classical.choice and Quot.sound. These declarations are outside the recorded independent exports.

@@ -25,3 +25,4 @@ import MAP.NoisyReserve
 import MAP.Continuation
 import MAP.Discretion
 import MAP.Renewal
+import MAP.Framing
