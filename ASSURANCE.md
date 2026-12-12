@@ -90,3 +90,7 @@ Lean 4.31.0 compiled Enactment and the integrated entry point. The four targets 
 ## Nested-viability increment
 
 Lean 4.31.0 compiled Scale and the integrated entry point. The four targets in [ScaleAudit.lean](lean/ScaleAudit.lean) passed the ordinary axiom audit, which reported only propext, Classical.choice and Quot.sound. This increment is outside the recorded independent exports.
+
+## Integration increment
+
+Lean 4.31.0 compiled Integration and the integrated entry point. The four targets in [IntegrationAudit.lean](lean/IntegrationAudit.lean) passed the ordinary axiom audit, reporting only propext. This increment is outside the recorded independent exports.

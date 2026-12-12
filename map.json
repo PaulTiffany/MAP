@@ -53,7 +53,12 @@
   "framing_audit": {"manifest":"lean/FramingAudit.lean","ordinary_audit_targets":10,"report":"ASSURANCE.md"},
   "enactment_audit": {"manifest":"lean/EnactmentAudit.lean","ordinary_audit_targets":4,"report":"ASSURANCE.md"},
   "scale_audit": {"manifest":"lean/ScaleAudit.lean","ordinary_audit_targets":4,"report":"ASSURANCE.md"},
+  "integration_audit": {"manifest":"lean/IntegrationAudit.lean","ordinary_audit_targets":4,"report":"ASSURANCE.md"},
   "claims": [
+    {"id":"lean.integration.preservationBlocks","status":"mechanically_proved","statement":"Under the power-down wiring constraint, paths preserving continuous receiver operation leave wiring invariant.","source":{"path":"lean/MAP/Integration.lean","theorem":"MAP.Integration.preservationBlocks"}},
+    {"id":"lean.integration.revisionCloses","status":"mechanically_proved","statement":"Both local demonstrations work in the staged state. Closure is impossible under continuous receiver operation and reachable by a revision preserving source operation.","source":{"path":"lean/MAP/Integration.lean","theorem":"MAP.Integration.revisionCloses"}},
+    {"id":"lean.integration.localGainLosesEdit","status":"mechanically_proved","statement":"Powering the receiver establishes a local capability and makes the immediate wiring edit inadmissible.","source":{"path":"lean/MAP/Integration.lean","theorem":"MAP.Integration.localGainLosesEdit"}},
+    {"id":"lean.integration.closureNotReportable","status":"mechanically_proved","statement":"Identical local capability flags can describe a staged or a connected circuit, so the flags alone cannot report closure.","source":{"path":"lean/MAP/Integration.lean","theorem":"MAP.Integration.closureNotReportable"}},
     {"id":"lean.scale.accounting","status":"mechanically_proved","statement":"Transfers cancel in total balances; external funding is added and both expenditures leave the ledger.","source":{"path":"lean/MAP/Scale.lean","theorem":"MAP.Scale.accounting"}},
     {"id":"lean.scale.reserveComposition","status":"mechanically_proved","statement":"Separate end-of-round balance inequalities exactly characterize joint provider viability and affordability of the common option.","source":{"path":"lean/MAP/Scale.lean","theorem":"MAP.Scale.reserveComposition"}},
     {"id":"lean.scale.localGainCommonLoss","status":"mechanically_proved","statement":"The same reciprocal delivery with viable, growing provider balances can make the enclosing revision option unaffordable.","source":{"path":"lean/MAP/Scale.lean","theorem":"MAP.Scale.localGainCommonLoss"}},

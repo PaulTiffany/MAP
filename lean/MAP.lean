@@ -28,3 +28,4 @@ import MAP.Renewal
 import MAP.Framing
 import MAP.Enactment
 import MAP.Scale
+import MAP.Integration

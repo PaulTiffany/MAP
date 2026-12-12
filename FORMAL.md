@@ -348,3 +348,18 @@ For arbitrary transfers, service bills, and explicit external funding, the ledge
 Enactment separately models justified immediate precaution that induces renewed exposure. This witness isolates a different mechanism, distribution and expenditure of a given budget even with the same protected physical branch on both settlements. Its comparison shows how a regulation can preserve service and revision when the feasible interval is nonempty. An application must justify this service link, the revision authority, the timing of payment and the possibility of changing terms. It leaves productive specialization and dependence produced by policy as distinct possibilities.
 
 Principia 1.2.26 and Appendix C place generation and stabilization on a shared Observer-visible domain. Its sufficiency direction includes an explicit coupling threshold. Transporting such a result between organizational scales would additionally require showing how the locally retained changes enter the enclosing Observer's consequential domain and viability budget. The ledger gives a finite obstruction to one composition claim, without identifying resource flows with the source fluxes or local acquisition with the full Dual Horizon conditions.
+
+## Local achievements and encompassing realization
+
+The circuit witness distinguishes two local capabilities from their joint realization. An operating source and an operating receiver can be demonstrated in isolation. Closure additionally requires a physical connection. The edit rule requires the receiver to be powered down while that connection is made. The source remains operable. With that constraint, any path preserving continuous receiver operation has invariant wiring. The path from the staged circuit through power-down, wiring, and power-up reaches closure while preserving the source and recovering the receiver. This is an abstract architecture witness. Its powered flags stand for local capability tests, and its connected flag stipulates the native actuating connection. [Integration proofs](lean/MAP/Integration.lean)
+
+| Milestone | Source works | Receiver works | Wiring edit admissible | Circuit closes |
+|---|---|---|---|---|
+| Source ready | Yes | No | Yes | No |
+| Local receiver demonstration | Yes | Yes | No | No |
+| Receiver down and wired | Yes | No | Yes | No |
+| Native circuit | Yes | Yes | No | Yes |
+
+A local achievement can be genuine and close off an edit while it is being maintained. A record of the local demonstrations alone cannot report closure, because the staged and connected configurations have identical local capability flags. The receiver capability returns at closure, even though its wiring has changed. An implementation-preserving policy that also preserves current operation is a special case of the proved obstruction. A different physical protocol could permit live reconfiguration and would change the obstruction. The theorem does not rank every intermediate state by distance to closure or confer value on arbitrary regression.
+
+For a collaborator, a dashboard of passed local tests cannot substitute for a test that observes the complete causal path. When global fidelity is in doubt, keep the local results, the integration predicate, and the current edit restrictions visible as separate facts. An encompassing test supplies evidence about whether preserving a current implementation serves the goal. The relation to Generative Asymmetry and Grace is interpretive. Here a controlled interruption can preserve an operable source and make a different joint configuration possible. There is no claim about geometric repair or the internal motives of an actual collaborator.
