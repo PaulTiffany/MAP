@@ -11,9 +11,9 @@ We learned to stabilize competition by making destruction mutual.
 | *I cannot defect because you can destroy me.* | *I can progress because your progress helps preserve mine.* |
 | Stability through reciprocal threat. | Stability through reciprocal capacity to improve. |
 
-MAP asks whether interaction can be structured so that **continued mutual progress becomes the stable trajectory**.
+MAP asks whether interaction can give each participant viable ways to develop, even as their questions, capabilities, and reasons for participating change.
 
-It does **not** assume cooperation automatically wins. The formal work studies what lets progress propagate — and what stops it.
+The research distinguishes what participants make possible for each other, what they can safely rely on, and what they choose to realize.
 
 ### See it
 
@@ -25,14 +25,12 @@ The scene now lives at the project root; its former demo route is removed. The p
 
 ### Formal mathematics
 
-The independently assured Lean core includes a covenant in which two bounded participants acquire distinct consequential capabilities through reciprocal exchange while preserving individual viability. The same covenant supplies informative tests of the Other's causal contribution. This is a finite realization of MAP. Sustained reciprocal progress remains open.
+The independently assured Lean core includes a covenant in which two bounded participants acquire distinct consequential capabilities through reciprocal exchange while preserving individual viability. The same covenant supplies informative tests of the Other's causal contribution. This is a finite realization of MAP. Sustained reciprocal development and the formation of new goods remain open. The research overview explains how the witnesses and obstructions fit together.
 
-A separate population result gives convergence under a persistent quantitative advantage and the specified contraction. Its counterexamples show how increasing drift or replenishing non-MAP inflow can prevent convergence.
+A separate population result gives convergence under a persistent quantitative advantage and the specified contraction. Its counterexamples show that increasing drift alone gives insufficient grounds for convergence and that replenishing non-MAP inflow can prevent it.
 
-[Formal core](FORMAL.md) · [Independent assurance](ASSURANCE.md) · [Lean reciprocal witness](lean/MAP/ReciprocalExample.lean) · [Provenance](PROVENANCE.md) · [Claim registry](map.json)
+[Research overview](RESEARCH.md) · [Formal core](FORMAL.md) · [Independent assurance](ASSURANCE.md) · [Lean reciprocal witness](lean/MAP/ReciprocalExample.lean) · [Provenance](PROVENANCE.md) · [Claim registry](map.json)
 
 ---
-
-**MAD amortizes distrust. MAP amortizes trustworthy cooperation.**
 
 Research and formalization: **Paul Carver Tiffany III** · [CC BY 4.0](LICENSE)
