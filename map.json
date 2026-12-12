@@ -52,7 +52,12 @@
   "renewal_audit": {"manifest":"lean/RenewalAudit.lean","ordinary_audit_targets":7,"report":"ASSURANCE.md"},
   "framing_audit": {"manifest":"lean/FramingAudit.lean","ordinary_audit_targets":10,"report":"ASSURANCE.md"},
   "enactment_audit": {"manifest":"lean/EnactmentAudit.lean","ordinary_audit_targets":4,"report":"ASSURANCE.md"},
+  "scale_audit": {"manifest":"lean/ScaleAudit.lean","ordinary_audit_targets":4,"report":"ASSURANCE.md"},
   "claims": [
+    {"id":"lean.scale.accounting","status":"mechanically_proved","statement":"Transfers cancel in total balances; external funding is added and both expenditures leave the ledger.","source":{"path":"lean/MAP/Scale.lean","theorem":"MAP.Scale.accounting"}},
+    {"id":"lean.scale.reserveComposition","status":"mechanically_proved","statement":"Separate end-of-round balance inequalities exactly characterize joint provider viability and affordability of the common option.","source":{"path":"lean/MAP/Scale.lean","theorem":"MAP.Scale.reserveComposition"}},
+    {"id":"lean.scale.localGainCommonLoss","status":"mechanically_proved","statement":"The same reciprocal delivery with viable, growing provider balances can make the enclosing revision option unaffordable.","source":{"path":"lean/MAP/Scale.lean","theorem":"MAP.Scale.localGainCommonLoss"}},
+    {"id":"lean.scale.protectedReallocation","status":"mechanically_proved","statement":"The exact symmetric rate interval preserves both provider floors and common revision ability with the same physical exchange.","source":{"path":"lean/MAP/Scale.lean","theorem":"MAP.Scale.protectedReallocation"}},
     {"id":"lean.enactment.precautionJustified","status":"mechanically_proved","statement":"The threat-based rule satisfies the exact immediate safety condition; exposed states require the guard.","source":{"path":"lean/MAP/Enactment.lean","theorem":"MAP.Enactment.precautionJustified"}},
     {"id":"lean.enactment.guardFeedback","status":"mechanically_proved","statement":"In the stipulated feedback model guarding an exposed state secures current safety and creates the next exposure. Switching it off ends the next exposure but fails current safety.","source":{"path":"lean/MAP/Enactment.lean","theorem":"MAP.Enactment.guardFeedback"}},
     {"id":"lean.enactment.locallySafeDiscretionLost","status":"mechanically_proved","statement":"The guard-only orbit stays safe at every step while maintaining exposure and exhausting both discretionary reserves.","source":{"path":"lean/MAP/Enactment.lean","theorem":"MAP.Enactment.locallySafeDiscretionLost"}},
