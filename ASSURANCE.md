@@ -122,3 +122,7 @@ Lean 4.31.0 compiled Commitment and the integrated entry point. The three target
 ## Solidarity increment
 
 Lean 4.31.0 compiled Solidarity and the integrated entry point. The three targets in [SolidarityAudit.lean](lean/SolidarityAudit.lean) passed the ordinary audit with no axiom dependencies. This increment is outside the recorded independent exports.
+
+## Developmental comparison increment
+
+Lean 4.31.0 compiled Developmental and the integrated entry point. The four targets in [DevelopmentalAudit.lean](lean/DevelopmentalAudit.lean) passed the ordinary audit. Classical.choice was the only reported axiom. This increment is outside the recorded independent exports.
