@@ -1,4 +1,70 @@
-# Independent assurance of the first MAP core
+# Independent assurance of MAP
+
+## Consolidated checkpoint
+
+The mathematical source is frozen at **e74be5c913da64ea75e93e4f33e4b52edc855683**. This report and its manifest accompany the same mathematical source. Earlier checkpoints remain identifiable in the historical record below.
+
+The 22 versioned Lean audit files contain 188 `#print axioms` entries. The ten Recovery targets appear in both `Audit.lean` and `RecoveryAudit.lean`. The [consolidated manifest](lean/AssuranceTargets.txt) lists the **178 distinct theorem targets**. This run checked all 178 in one export, including the 104 previously independently checked targets and the 74 outstanding targets. Independent coverage is the manifest and its exported dependency closure. Native fresh replay covers the integrated `MAP` environment.
+
+### Build and trust boundary
+
+- Lean **4.31.0** at `68218e876d2a38b1985b8590fff244a83c321783`. Mathlib at `fabf563a7c95a166b8d7b6efca11c8b4dc9d911f`. All dependency revisions come from the [Lake manifest](lean/lake-manifest.json), Git blob `47477e96f081b239615a3a30b3480e366bf3dbea`.
+- The native Windows compiler rebuilt the project modules using clean pinned dependency checkouts and compatible cached dependencies. The integrated build exited 0. The consolidated ordinary axiom audit exited 0 and printed an axiom result for every manifest name, including 36 with no axiom dependencies. Native `leanchecker --fresh MAP` exited 0.
+- The exporter ran with `--export-unsafe` so the scan could detect unsafe dependencies instead of relying on the exporter's default filter. The selected targets were all theorem records with bodies. Every exported constant reference resolved inside the stream. The closure had no unsafe or non-safe declarations and no `sorryAx` or unexpected axiom. Its only axioms were `propext`, `Classical.choice`, and `Quot.sound`. The ordinary per-target axiom lists stayed within the same allowlist.
+- The independent checkers consumed identical portable NDJSON in WSL. Nanoda enforced the allowlist with hard failure on any other axiom. Lean4lean remains outside this run because the available builds target different Lean versions.
+
+### Exporter control and independent checks
+
+Native lean4export at `8554815c2dc6b7abe99ec1f08849c9759ba77947` emitted format **3.1.0**. The native control `ForcingKernel.Sieve.ext` exited 0 with empty stderr and reproduced the established SHA-256. Both verified comparators accepted its source-authored challenge and rejected its altered challenge with exit 1 and a type mismatch. Nanoda accepted the control with zero typechecker errors. A preliminary ordinary audit against an older artifact directory encountered missing declarations before verification. The audit below used the fresh build.
+
+| Instrument | Pinned revision | Consolidated result |
+|---|---|---|
+| con-ron | `365241b8ac6ad82d676d0ea84ae0ed1f6ae216d6` | 18,004 declarations accepted in verified mode. All 178 targets matched. Altered type rejected with exit 1. |
+| con-leche | `f619b39396be03e2a51ee96aa9ff20f9df6f3b78` | 18,004 declarations accepted in verified mode. All 178 targets matched. Altered type rejected with exit 1. |
+| nanoda | `7aa17cf6d5aca6a298db935f5a317076db2d1e25` | 19,319 declarations checked, exit 0. Zero typechecker errors. Its axiom pretty-printer reported one diagnostic. |
+
+The matching challenge copied each selected theorem's name, universe parameters, and elaborated type into a placeholder axiom. The solution retained the original theorem and body. Both comparators justified exactly the manifest names. The altered challenge replaced the type of `MAP.ReciprocalExample.completedReceipt` with that of `MAP.ReciprocalExample.reciprocalMAP`. Both comparators rejected this changed type. The matching stream was generated from the frozen elaborated proof stream. The source-authored control exercises comparison against an independently prepared statement.
+
+### Run record
+
+| Artifact | Bytes | SHA-256 |
+|---|---:|---|
+| Manifest, LF | 6,287 | `b6778e422745a9884e944283bf0c2923f5166663be14c9b352a9d382fec89cbd` |
+| Control | 104,105 | `f4cb3fc9ca546d27ab53c58b754ae0dea7e79a79bc8dd0c65e0995e7037b0b0a` |
+| Proof | 86,773,366 | `a0aab087ec9b119cf147352f4dab89782433eebce49228307f52c3065d673ef2` |
+| Matching challenge | 86,771,276 | `655f18897a65d56b65298f9b0933aca0946f9a9ebfca5e0281d4093f2e6c9f3f` |
+| Altered challenge | 86,771,275 | `f211496157ccf233d50df6bc485829a8c5867c90ccc43b539e26d6aed1b0f978` |
+
+The control has 2,000 lines. The consolidated proof has 1,622,301 lines, including 12,449 theorems, 4,925 definitions, 16 opaque declarations, 607 inductive groups, 4 quotient records, 3 axioms. The independent checker counts use their own declaration accounting. The proof and two consolidated challenges together used 248.3 MiB on disk.
+
+The 45-module build and its initial audit took approximately 1168 s. The native control took 9.85 s, 1,456.5 MiB peak working set. The ordinary audit took 36.96 s, 3,137.7 MiB peak working set. Fresh replay took 2548.37 s, 6,217.4 MiB peak working set. Export took 48.74 s, 4,844.6 MiB peak working set. The final control, ordinary audit, native replay and export had empty stderr. The build reported `This simp argument is unused:`. WSL had 9,945 MiB of RAM and 4,096 MiB of swap. The Windows volume had about 50 GiB available at the start. The checker measurements are from GNU time.
+
+| Checker invocation | Exit | Elapsed (m:ss) | Peak resident KiB |
+|---|---:|---:|---:|
+| con-ron-proof | 0 | 0:03.49 | 149,100 |
+| con-ron-compare | 0 | 0:06.20 | 160,088 |
+| con-ron-altered | 1 | 0:04.87 | 161,900 |
+| con-leche-proof | 0 | 0:03.04 | 198,824 |
+| con-leche-compare | 0 | 0:07.63 | 234,756 |
+| con-leche-altered | 1 | 0:06.69 | 240,876 |
+| nanoda-proof | 0 | 0:04.73 | 100,484 |
+
+### Reproduction and scope
+
+1. Use the pinned dependency revisions and build the project with Lean 4.31.0. Run `leanchecker --fresh MAP` and check an audit file containing `import MAP` followed by one `#print axioms` per manifest line.
+2. Put the pinned export library and project and dependency artifacts on the native Lean search path. Reproduce the control with `lean --run Main.lean ForcingKernel.Site -- ForcingKernel.Sieve.ext`. Export with `lean --run Main.lean MAP --export-unsafe --` followed by `MAP.ReciprocalExample.reciprocalMAP` and the rest of the manifest in file order. Capture raw stdout and separate stderr. Check coverage, declarations, constant references, and the axiom and safety fields, including the nested inductive records.
+3. Run con-ron and con-leche with `--verified --jobs=2 -- proof.ndjson` and with `--verified --jobs=2 --compare -- challenge.ndjson proof.ndjson`. Reconcile the justified names against the manifest. Run the altered control separately. Run nanoda with two threads, a 256 MiB thread stack setting, natural-number and string extensions, and the strict three-axiom allowlist.
+4. Publish the manifest, checkpoint, and report. Bulk streams and diagnostic logs remain local.
+
+This establishes independent kernel acceptance and elaborated statement fidelity for the selected mathematics. The [correspondence review](FORMAL.md) records transport premises and limitations. The [research overview](RESEARCH.md) distinguishes checked results from proposed interpretations and empirical questions. Sustained reciprocal constitutive development, spectral and energetic correspondence, and the bridge from dyadic MAP to evolutionary stability remain research obligations.
+
+---
+
+## Historical record
+
+The entries below describe the scope at the time of each sprint. The consolidated checkpoint above supersedes their coverage boundaries.
+
+### Independent assurance of the first MAP core
 
 The mathematical checkpoint is **e0af07005280238bc66dc563fd7bd3251ad04bf5**. The target manifest is the 80 distinct names in [lean/Audit.lean](lean/Audit.lean) at that checkpoint. Assurance covers those declarations and their exported transitive dependencies. The pre-Recovery checkpoint is d2ff2a4.
 

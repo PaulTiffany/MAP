@@ -159,7 +159,7 @@ This changes the scope of the original Book V exhaustiveness claim. The proved p
 | Observer-relative correction to the Book V band | [directionalPartition and warrantedExclusive](lean/MAP/TestTime.lean) | Checked partition and conditional ascription for the proposed test-time definitions. Score calibration, matched comparison and viability evidence are supplied by the application. |
 | Zero progress versus loss through imposed equivalence | [masOfCommonCode](lean/MAP/TestTime.lean) | Checked sufficient condition using two actionable fiber-loss witnesses. |
 
-The integrated Lean 4.31.0 build used pinned cached Mathlib dependencies. Audit.lean checks the selected declarations for their axiom dependencies. The 80-declaration selection and its exported closures passed independent assurance at the scope checkpoint. [Verification report](ASSURANCE.md)
+The integrated Lean 4.31.0 build used pinned cached Mathlib dependencies. The [consolidated manifest](lean/AssuranceTargets.txt) lists all 178 independently checked targets from the versioned axiom audit files. The independent run covers their exported dependency closures. [Verification report](ASSURANCE.md)
 
 ## Strategic encounters and acquired assurance
 

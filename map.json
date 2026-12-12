@@ -29,14 +29,20 @@
     {"map":"MAP.Recovery.trackingBound","types":"time-indexed product states on a common metric","role":"track evolving fixed points","loss":"projective","scope":"discrete common-space contraction specialization"}
   ],
   "assurance": {
-    "checkpoint": "e0af07005280238bc66dc563fd7bd3251ad04bf5",
-    "scope": "80 named declarations in lean/Audit.lean and their exported transitive dependencies",
+    "checkpoint": "e74be5c913da64ea75e93e4f33e4b52edc855683",
+    "manifest": "lean/AssuranceTargets.txt",
+    "target_count": 178,
+    "scope": "All distinct targets from the 22 Lean audit files and their exported transitive dependency closure.",
     "report": "ASSURANCE.md",
-    "proof_export_sha256": "ae45635719ed3bc91e7cb4b4ed2923af342dcf99d51035445eff0b3dc72eb093",
+    "proof_export_sha256": "a0aab087ec9b119cf147352f4dab89782433eebce49228307f52c3065d673ef2",
+    "matching_challenge_sha256": "655f18897a65d56b65298f9b0933aca0946f9a9ebfca5e0281d4093f2e6c9f3f",
+    "altered_challenge_sha256": "f211496157ccf233d50df6bc485829a8c5867c90ccc43b539e26d6aed1b0f978",
     "axioms": ["propext", "Classical.choice", "Quot.sound"],
     "independent_kernel_acceptance": ["con-ron", "con-leche", "nanoda"],
-    "statement_comparison": "Verified con-ron and con-leche justified the exact 80 elaborated target types and rejected the altered completedReceipt type.",
-    "native_replay": "Lean 4.31.0 leanchecker exit 0"
+    "statement_comparison": "Verified con-ron and con-leche matched all 178 exported elaborated target statements and rejected the altered completedReceipt type.",
+    "native_replay": "Lean 4.31.0 leanchecker --fresh MAP exited 0.",
+    "previous_core_checkpoint": "e0af07005280238bc66dc563fd7bd3251ad04bf5",
+    "correspondence": "FORMAL.md records source transports and limitations separately from proof verification."
   },
   "open_research": [
     "Sustained reciprocal progress through renewed opportunities for consequential acquisition.",
@@ -47,7 +53,7 @@
   "development_audit": {"manifest":"lean/DevelopmentAudit.lean","scope":"Seven development theorems independently checked together with the seven retention theorems. See ASSURANCE.md."},
   "retention_audit": {"manifest":"lean/RetentionAudit.lean","report":"ASSURANCE.md","combined_targets":14,"proof_export_sha256":"7aaa896f95ac591105f7fdcf6a63b5202e849110cadb9404f18725cccf902b04"},
   "reserve_audit": {"manifest":"lean/ReserveAudit.lean","targets":7,"report":"ASSURANCE.md"},
-  "continuation_audit": {"manifest":"lean/ContinuationAudit.lean","independently_checked_targets":3,"ordinary_audit_targets":4,"report":"ASSURANCE.md"},
+  "continuation_audit": {"manifest":"lean/ContinuationAudit.lean","independently_checked_targets":4,"ordinary_audit_targets":4,"report":"ASSURANCE.md"},
   "discretion_audit": {"manifest":"lean/DiscretionAudit.lean","ordinary_audit_targets":3,"report":"ASSURANCE.md"},
   "renewal_audit": {"manifest":"lean/RenewalAudit.lean","ordinary_audit_targets":7,"report":"ASSURANCE.md"},
   "framing_audit": {"manifest":"lean/FramingAudit.lean","ordinary_audit_targets":10,"report":"ASSURANCE.md"},

@@ -25,7 +25,7 @@ The scene now lives at the project root; its former demo route is removed. The p
 
 ### Formal mathematics
 
-The independently assured Lean core includes a covenant in which two bounded participants acquire distinct consequential capabilities through reciprocal exchange while preserving individual viability. The same covenant supplies informative tests of the Other's causal contribution. This is a finite realization of MAP. Sustained reciprocal development and the formation of new goods remain open. The research overview explains how the witnesses and obstructions fit together.
+The independently assured Lean core includes a covenant in which two bounded participants acquire distinct consequential capabilities through reciprocal exchange while preserving individual viability. The same covenant supplies informative tests of the Other's causal contribution. This is a finite realization of MAP. Sustained reciprocal development and the formation of new goods remain open. The consolidated assurance covers 178 named theorems and their exported dependencies.
 
 A separate population result gives convergence under a persistent quantitative advantage and the specified contraction. Its counterexamples show that increasing drift alone gives insufficient grounds for convergence and that replenishing non-MAP inflow can prevent it.
 
