@@ -134,3 +134,7 @@ Lean 4.31.0 compiled Betrayal and the integrated entry point. The six targets in
 ## Matched offer increment
 
 Lean 4.31.0 compiled OfferedGrace and the integrated entry point. The three targets in [OfferedGraceAudit.lean](lean/OfferedGraceAudit.lean) passed the ordinary audit, reporting only propext, Classical.choice and Quot.sound. This increment is outside the recorded independent exports.
+
+## Mutual uplift increment
+
+Lean 4.31.0 compiled Uplift and the integrated entry point. The four targets in [UpliftAudit.lean](lean/UpliftAudit.lean) passed the ordinary audit, reporting only propext, Classical.choice and Quot.sound. The extraction countermodel depends on no axioms. This increment is outside the recorded independent exports.
