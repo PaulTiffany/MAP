@@ -94,3 +94,7 @@ Lean 4.31.0 compiled Scale and the integrated entry point. The four targets in [
 ## Integration increment
 
 Lean 4.31.0 compiled Integration and the integrated entry point. The four targets in [IntegrationAudit.lean](lean/IntegrationAudit.lean) passed the ordinary axiom audit, reporting only propext. This increment is outside the recorded independent exports.
+
+## Consequential reachability increment
+
+Lean 4.31.0 compiled ConsequentialReach and the integrated entry point. The seven targets in [ConsequentialReachAudit.lean](lean/ConsequentialReachAudit.lean) passed the ordinary axiom audit, which reported only propext, Classical.choice and Quot.sound. This increment is outside the recorded independent exports.
